@@ -1,0 +1,2159 @@
+TY  - JOUR
+TI  - Ranking Nursing Diagnoses by Predictive Relevance for Intensive Care Unit Transfer Risk in Adult and Pediatric Patients: A Machine Learning Approach with Random Forest
+PY  - 2025
+PB  - Multidisciplinary Digital Publishing Institute
+SN  - 2227-9032
+T2  - Healthcare
+DO  - 10.3390/healthcare13111339
+UR  - https://doi.org/10.3390/healthcare13111339
+DA  - 2025-06-04
+AU  - Cesare, Manuele
+C1  - Section of Hygiene, Department of Health Science and Public Health, Catholic University of the Sacred Heart, 00168 Rome, Italy
+C1  - Section of Hygiene, Woman and Child Health and Public Health, Gemelli IRCCS University Hospital Foundation, 00168 Rome, Italy
+AU  - Nurchis, Mario
+C1  - Department of Life Science, Health and Health Professions, Link Campus University, 00165 Rome, Italy
+C1  - Section of Hygiene, Department of Health Science and Public Health, Catholic University of the Sacred Heart, 00168 Rome, Italy
+AU  - Group, Nursing and Public
+C1  - Section of Hygiene, Department of Health Science and Public Health, Catholic University of the Sacred Heart, 00168 Rome, Italy
+AU  - Damiani, Gianfranco
+C1  - Section of Hygiene, Department of Health Science and Public Health, Catholic University of the Sacred Heart, 00168 Rome, Italy
+C1  - Section of Hygiene, Woman and Child Health and Public Health, Gemelli IRCCS University Hospital Foundation, 00168 Rome, Italy
+AU  - Cocchieri, Antonello
+C1  - Section of Hygiene, Department of Health Science and Public Health, Catholic University of the Sacred Heart, 00168 Rome, Italy
+C1  - Section of Hygiene, Woman and Child Health and Public Health, Gemelli IRCCS University Hospital Foundation, 00168 Rome, Italy
+LA  - en
+KW  - nursing diagnosis
+KW  - ICU transfer
+KW  - clinical deterioration
+KW  - early warning indicators
+KW  - feature importance
+KW  - random forest
+KW  - pediatric patients
+KW  - adult patients
+KW  - mobility impairment
+KW  - fall risk
+KW  - acute pain
+KW  - injury risk
+KW  - sleep disorders
+VL  - 13
+IS  - 11
+SP  - 1339
+AB  - Background/Objectives: In hospital settings, the wide variability of acute and complex chronic conditions-among both adult and pediatric patients-requires advanced approaches to detect early signs of clinical deterioration and the risk of transfer to the intensive care unit (ICU). Nursing diagnoses (NDs), standardized representations of patient responses to actual or potential health problems, reflect nursing complexity. However, most studies have focused on the total number of NDs rather than the individual role each diagnosis may play in relation to outcomes such as ICU transfer. This study aimed to identify and rank the specific NDs most strongly associated with ICU transfers in hospitalized adult and pediatric patients. Methods: A retrospective, monocentric observational study was conducted using electronic health records from an Italian tertiary hospital. The dataset included 42,735 patients (40,649 adults and 2086 pediatric), and sociodemographic, clinical, and nursing data were collected. A random forest model was applied to assess the predictive relevance (i.e., variable importance) of individual NDs in relation to ICU transfers. Results: Among adult patients, the NDs most strongly associated with ICU transfer were Physical mobility impairment, Injury risk, Skin integrity impairment risk, Acute pain, and Fall risk. In the pediatric population, Acute pain, Injury risk, Sleep pattern disturbance, Skin integrity impairment risk, and Airway clearance impairment emerged as the NDs most frequently linked to ICU transfer. The models showed good performance and generalizability, with stable out-of-bag and validation errors across iterations. Conclusions: A prioritized ranking of NDs appears to be associated with ICU transfers, suggesting their potential utility as early warning indicators of clinical deterioration. Patients presenting with high-risk diagnostic profiles should be prioritized for enhanced clinical surveillance and proactive intervention, as they may represent vulnerable populations.
+ER  -
+TY  - JOUR
+TI  - Development and Temporal Validation of a Machine Learning Model to Predict Clinical Deterioration
+PY  - 2023
+PB  - American Academy of Pediatrics
+SN  - 2154-1671
+T2  - Hospital Pediatrics
+DO  - 10.1542/hpeds.2023-007308
+UR  - https://doi.org/10.1542/hpeds.2023-007308
+DA  - 2023-12-06
+AU  - Foote, Henry
+C1  - aDivisions of Pediatric Cardiology
+AU  - Shaikh, Zohaib
+C1  - bDuke Institute for Health Innovation
+C1  - cDepartment of Medicine, Weill Cornell Medical Center, New York, New York
+C1  - bDuke Institute for Health Innovation; gPediatric Critical Care Medicine
+AU  - Witt, Daniel
+C1  - bDuke Institute for Health Innovation
+C1  - dMayo Clinic Alix School of Medicine, Rochester, Minnesota
+C1  - bDuke Institute for Health Innovation; dMayo Clinic Alix School of Medicine, Rochester, Minnesota
+AU  - Shen, Tong
+C1  - eDepartment of Biomedical Engineering
+AU  - Ratliff, William
+C1  - bDuke Institute for Health Innovation
+AU  - Shi, Harvey
+C1  - bDuke Institute for Health Innovation
+AU  - Gao, Michael
+C1  - bDuke Institute for Health Innovation
+AU  - Nichols, Marshall
+C1  - bDuke Institute for Health Innovation
+AU  - Sendak, Mark
+C1  - bDuke Institute for Health Innovation
+AU  - Balu, Suresh
+C1  - bDuke Institute for Health Innovation
+AU  - Osborne, Karen
+C1  - fDuke University Health System, Duke University, Durham, North Carolina
+AU  - Kumar, Karan
+C1  - gPediatric Critical Care Medicine
+AU  - Jackson, Kimberly
+C1  - gPediatric Critical Care Medicine
+AU  - McCrary, Andrew
+C1  - aDivisions of Pediatric Cardiology
+AU  - Li, Jennifer
+C1  - aDivisions of Pediatric Cardiology
+LA  - en
+KW  - clinical deterioration prediction
+KW  - hospitalized children
+KW  - early warning scores
+KW  - Pediatric Early Warning Score
+KW  - LightGBM
+KW  - random forest
+KW  - ICU transfer
+KW  - in-hospital mortality
+KW  - temporal validation
+KW  - lead time
+KW  - positive predictive value
+VL  - 14
+IS  - 1
+SP  - 11
+EP  - 20
+AB  - OBJECTIVES: Early warning scores detecting clinical deterioration in pediatric inpatients have wide-ranging performance and use a limited number of clinical features. This study developed a machine learning model leveraging multiple static and dynamic clinical features from the electronic health record to predict the composite outcome of unplanned transfer to the ICU within 24 hours and inpatient mortality within 48 hours in hospitalized children. METHODS: Using a retrospective development cohort of 17 630 encounters across 10 388 patients, 2 machine learning models (light gradient boosting machine [LGBM] and random forest) were trained on 542 features and compared with our institutional Pediatric Early Warning Score (I-PEWS). RESULTS: The LGBM model significantly outperformed I-PEWS based on receiver operating characteristic curve (AUROC) for the composite outcome of ICU transfer or mortality for both internal validation and temporal validation cohorts (AUROC 0.785 95% confidence interval [0.780-0.791] vs 0.708 [0.701-0.715] for temporal validation) as well as lead-time before deterioration events (median 11 hours vs 3 hours; P = .004). However, LGBM performance as evaluated by precision recall curve was lesser in the temporal validation cohort with associated decreased positive predictive value (6% vs 29%) and increased number needed to evaluate (17 vs 3) compared with I-PEWS. CONCLUSIONS: Our electronic health record based machine learning model demonstrated improved AUROC and lead-time in predicting clinical deterioration in pediatric inpatients 24 to 48 hours in advance compared with I-PEWS. Further work is needed to optimize model positive predictive value to allow for integration into clinical practice.
+ER  -
+TY  - JOUR
+TI  - A prediction model for bacteremia and transfer to intensive care in pediatric and adolescent cancer patients with febrile neutropenia
+PY  - 2022
+PB  - Nature Portfolio
+SN  - 2045-2322
+T2  - Scientific Reports
+DO  - 10.1038/s41598-022-11576-z
+UR  - https://doi.org/10.1038/s41598-022-11576-z
+DA  - 2022-05-06
+AU  - Alali, Muayad
+C1  - Department of Pediatrics, Division of Infectious Diseases, University of Chicago Medicine, Chicago, IL, USA. muayad.alali20@gmail.com
+C1  - Department of Pediatrics, Division of Infectious Diseases, University of Chicago Medicine, Chicago, IL, USA
+AU  - Mayampurath, Anoop
+C1  - Center for Research Informatics, The University of Chicago, Chicago, IL, USA
+C1  - Department of Pediatrics, The University of Chicago, Chicago, IL, USA
+AU  - Dai, Yangyang
+C1  - Center for Research Informatics, The University of Chicago, Chicago, IL, USA
+AU  - Bartlett, Allison
+C1  - Department of Pediatrics, Division of Infectious Diseases, University of Chicago Medicine, Chicago, IL, USA
+LA  - en
+KW  - febrile neutropenia
+KW  - bacteremia
+KW  - bloodstream infection
+KW  - childhood cancer
+KW  - adolescent cancer
+KW  - ICU transfer
+KW  - prediction model
+KW  - random forest
+KW  - hypotension
+KW  - acute lymphoblastic leukemia
+KW  - acute myeloid leukemia
+KW  - chemotherapy-induced neutropenia
+KW  - fever of unknown origin
+KW  - prognostic factors
+KW  - risk stratification
+KW  - sepsis risk
+VL  - 12
+IS  - 1
+SP  - 7429
+EP  - 7429
+AB  - Febrile neutropenia (FN) is a common condition in children receiving chemotherapy. Our goal in this study was to develop a model for predicting blood stream infection (BSI) and transfer to intensive care (TIC) at time of presentation in pediatric cancer patients with FN. We conducted an observational cohort analysis of pediatric and adolescent cancer patients younger than 24 years admitted for fever and chemotherapy-induced neutropenia over a 7-year period. We excluded stem cell transplant recipients who developed FN after transplant and febrile non-neutropenic episodes. The primary outcome was onset of BSI, as determined by positive blood culture within 7 days of onset of FN. The secondary outcome was transfer to intensive care (TIC) within 14 days of FN onset. Predictor variables include demographics, clinical, and laboratory measures on initial presentation for FN. Data were divided into independent derivation (2009-2014) and prospective validation (2015-2016) cohorts. Prediction models were built for both outcomes using logistic regression and random forest and compared with Hakim model. Performance was assessed using area under the receiver operating characteristic curve (AUC) metrics. A total of 505 FN episodes (FNEs) were identified in 230 patients. BSI was diagnosed in 106 (21%) and TIC occurred in 56 (10.6%) episodes. The most common oncologic diagnosis with FN was acute lymphoblastic leukemia (ALL), and the highest rate of BSI was in patients with AML. Patients who had BSI had higher maximum temperature, higher rates of prior BSI and higher incidence of hypotension at time of presentation compared with patients who did not have BSI. FN patients who were transferred to the intensive care (TIC) had higher temperature and higher incidence of hypotension at presentation compared to FN patients who didn't have TIC. We compared 3 models: (1) random forest (2) logistic regression and (3) Hakim model. The areas under the curve for BSI prediction were (0.79, 0.65, and 0.64, P < 0.05) for models 1, 2, and 3, respectively. And for TIC prediction were (0.88, 0.76, and 0.65, P < 0.05) respectively. The random forest model demonstrated higher accuracy in predicting BSI and TIC and showed a negative predictive value (NPV) of 0.91 and 0.97 for BSI and TIC respectively at the best cutoff point as determined by Youden's Index. Likelihood ratios (LRs) (post-test probability) for RF model have potential utility of identifying low risk for BSI and TIC (0.24 and 0.12) and high-risk patients (3.5 and 6.8) respectively. Our prediction model has a very good diagnostic performance in clinical practices for both BSI and TIC in FN patients at the time of presentation. The model can be used to identify a group of individuals at low risk for BSI who may benefit from early discharge and reduced length of stay, also it can identify FN patients at high risk of complications who might benefit from more intensive therapies at presentation.
+ER  -
+TY  - JOUR
+TI  - Machine Learning for Predicting Critical Events Among Hospitalized Children
+PY  - 2025
+PB  - American Medical Association
+SN  - 2574-3805
+T2  - JAMA Network Open
+DO  - 10.1001/jamanetworkopen.2025.13149
+UR  - https://doi.org/10.1001/jamanetworkopen.2025.13149
+DA  - 2025-05-30
+AU  - Strutz, Sierra
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison
+AU  - Liang, Huan
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison
+AU  - Carey, Kyle
+C1  - Department of Medicine, University of Chicago, Chicago, Illinois
+AU  - Bashiri, Fereshteh
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison
+AU  - Jani, Priti
+C1  - Department of Pediatrics, University of Chicago, Chicago, Illinois
+AU  - Gilbert, Emily
+C1  - Department of Medicine, Loyola University Medical Center, Chicago, Illinois
+AU  - Fitzgerald, Julie
+C1  - Department of Pediatrics, Loyola University Medical Center, Chicago, Illinois
+AU  - Kuehnel, Nicholas
+C1  - Department of Emergency Medicine, University of Wisconsin-Madison, Madison
+AU  - Dewan, Maya
+C1  - Division of Critical Care Medicine, Department of Pediatrics, University of Cincinnati, Cincinnati, Ohio
+AU  - Sanchez-Pinto, Lazaro
+C1  - Department of Pediatrics, Ann & Robert H Lurie Children’s Hospital of Chicago, Chicago, Illinois
+AU  - Edelson, Dana
+C1  - Department of Medicine, University of Chicago, Chicago, Illinois
+AU  - Afshar, Majid
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison
+AU  - Churpek, Matthew
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison
+AU  - Mayampurath, Anoop
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison
+LA  - en
+KW  - early warning scores
+KW  - pediatric hospitalization
+KW  - hospitalized children
+KW  - risk stratification
+KW  - extreme gradient boosting
+KW  - deep learning
+KW  - mechanical ventilation
+KW  - vasoactive drugs
+KW  - in-hospital mortality
+KW  - intensive care unit
+KW  - vital signs
+KW  - laboratory findings
+VL  - 8
+IS  - 5
+SP  - e2513149
+EP  - e2513149
+AB  - Importance: Unrecognized deterioration among hospitalized children is associated with a high risk of mortality and morbidity. The current approach to pediatric risk stratification is fragmented, as each hospital unit (emergency, ward, or intensive care) uses different tools for predicting specific outcomes. Objective: To develop a machine learning model for the early detection of deterioration across all units, thereby enabling a unified risk assessment throughout the patient's hospital stay. Design, Setting, and Participants: This retrospective cohort study used data from pediatric (age <18 years) admissions to inpatient and intensive care units at 3 tertiary care academic hospitals. Data were analyzed from January 2024 to March 2025. Main Outcomes and Measures: The primary outcome was critical events, defined as invasive mechanical ventilation, administration of vasoactive medications, or death within 12 hours of an observation. Results: The cohort included 135 621 patients (mean [SD] age, 7 [6] years; 60 376 [44.5%] female). Patient age, hospital unit, vital signs, laboratory results, and prior comorbidities were used to derive a regression-based model, an extreme gradient-boosted machine (XGB) model, and 2 deep learning models. Data from 2 hospitals were used as a derivation cohort, while patients in the third hospital constituted the hold-out external test cohort. The XGB model was the best-performing machine learning model, outperforming 2 existing ward-focused models in terms of discrimination (C statistic: XGB, 0.86; ward-focused models, 0.82 [P < .001] and 0.70 [P < .001]) and the number needed to alert (at an example 80% sensitivity: XGB, 6 ward-focused models: 9 and 11). The deep learning models did not exhibit improved performance. The XGB model performed better or equivalent to models trained for a specific hospital unit. Conclusions and Relevance: This retrospective cohort study describes the development of a novel hospitalwide model for continuously predicting the risk of critical events through the entirety of a child's stay. The model facilitated a unified framework for risk assessment in a pediatric hospital.
+ER  -
+TY  - JOUR
+TI  - Machine Learning-Based Pediatric Early Warning Score: Patient Outcomes in a Pre- Versus Post-Implementation Study, 2019–2023
+PY  - 2025
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000003656
+UR  - https://doi.org/10.1097/pcc.0000000000003656
+DA  - 2025-02-06
+AU  - Mayampurath, Anoop
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison, WI
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison, WI
+AU  - Carey, Kyle
+C1  - Department of Medicine, University of Chicago, Chicago, IL
+AU  - Palama, Brett
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Gonzalez, Monica
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Reid, Joe
+C1  - Department of Medicine, University of Chicago, Chicago, IL
+AU  - Bartlett, Allison
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Churpek, Matthew
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison, WI
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison, WI
+AU  - Edelson, Dana
+C1  - Department of Medicine, University of Chicago, Chicago, IL
+AU  - Jani, Priti
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+LA  - en
+KW  - Pediatric Early Warning Score
+KW  - machine learning prediction models
+KW  - clinical decision support
+KW  - ICU transfer
+KW  - critical events
+KW  - invasive mechanical ventilation
+KW  - vasoactive drugs
+KW  - pediatric inpatient care
+KW  - length of hospital stay
+KW  - implementation outcomes
+KW  - hospitalized children
+KW  - early warning systems
+KW  - risk prediction tools
+KW  - mortality risk
+VL  - 26
+IS  - 2
+SP  - e146
+EP  - e154
+AB  - OBJECTIVES: To describe the deployment of pediatric Calculated Assessment of Risk and Triage (pCART), a machine learning (ML) model to predict the risk of the direct ward to the ICU transfer within 12 hours, and the associated improved outcomes among hospitalized children. DESIGN: Pre- vs. post-implementation study. SETTING: An urban, tertiary-care, academic hospital. PATIENTS: Pediatric (age < 18 yr) admissions from May 1, 2019, to April 30, 2023. INTERVENTIONS: None. MEASUREMENTS AND MAIN RESULTS: Patients were divided into baseline, pre-pCART implementation (May 1, 2019, to April 30 2021), and post-pCART implementation (May 1, 2021, to April 30, 2023) cohorts. First-ward admissions with a high-risk score (pCART score ≥ 92) were considered as the main cohort. The primary outcome was the occurrence of critical events, defined as invasive mechanical ventilation, vasoactive drug administration, or death within 12 hours of the first high-risk pCART score. There were 2763 and 3943 patients in the baseline and implementation cohorts, respectively. pCART implementation was associated with a decrease in the percentage of the primary outcome from baseline 1.4% to 0.4% (p < 0.001), which converted to more than two-thirds lower adjusted odds of the primary outcome (odds ratio, 0.22 [95% CI, 0.11-0.40]; p < 0.001). pCART implementation was also associated with a decreased prevalence of critical events at 24 and 48 hours after a first high-risk score. We failed to identify any association between cohort period and overall hospital and ICU length-of-stay, number of ICU transfers, and time to ICU transfer. However, there was a difference in hospital length-of-stay among a subpopulation of patients transferred to the ICU (median 6 vs. 7 d; p < 0.001). Analysis of compliance metrics indicates sustained compliance achievements over time. CONCLUSIONS: The deployment of pCART, a ML-based pediatric risk stratification tool, for clinical decision support for pediatric ward patients, was associated with lower odds of critical events among high-risk patients.
+ER  -
+TY  - JOUR
+TI  - Machine Learning-Based Early Prediction of Pediatric Clinical Deterioration Using Multivariate Physiological and Laboratory Data
+PY  - 2026
+PB  - Núcleo de Estudos da Saúde do Adolescente (NESA)
+SN  - 1679-9941
+T2  - Adolescencia e Saude
+DO  - 10.67440/ahj.vi.3186
+UR  - https://doi.org/10.67440/ahj.vi.3186
+DA  - 2026-11-03
+AU  - Alam, Mehebub
+C1  - ASSISTANT PROFESSOR , PEDIATRIC MEDICINE , MURSHIDABAD MEDICAL COLLEGE AND HOSPITAL. , THE WEST BENGAL UNIVERSITY OF HEALTH SCIENCES , Kolkata- 700064 ,
+AU  - Assaf, Rana
+C1  - School of public Health Lebanese University ,
+AU  - Rawat, Dinesh
+C1  - Associate Professor, Department of Physiology and Biochemistry , L R Shah Homoeopathy College , Rajkot. Orcid
+LA  - en
+KW  - early prediction
+KW  - machine learning
+KW  - physiological parameters
+KW  - laboratory parameters
+KW  - time series trends
+KW  - XGBoost
+KW  - gradient boosting
+KW  - random forest
+KW  - logistic regression
+KW  - decision tree
+KW  - support vector machine
+KW  - pediatric intensive care
+KW  - vital signs
+KW  - inflammatory markers
+KW  - metabolic biomarkers
+SP  - 1673
+EP  - 1685
+AB  - Clinical deterioration in children can be a rapid process that necessitates rapid recognition to avoid adverse outcomes including respiratory failure, hemodynamic instability, need for transfer to intensive care, cardiac arrest, or death. This study aimed to create and test machine learning models for early prediction of pediatric clinical deterioration, based on multivariate physiological, laboratory and short-term trends. For analysis, a patient population of 800 paediatric patient records was created, with 171 (21.4%) patients having deteriorated within 24 hours. Demographic parameters, HR, RR, oxygen sat, SBP, temperature, CFT, GCS, urine output, inflammatory and metabolic lab parameters, and 6-hour trends were used as predictor variables. The five supervised learning algorithms logistic regression, decision tree, random forest, support vector machine and gradient boosting/XGBoost – were tested with accuracy, sensitivity, specificity, precision, F1 score, and area under the receiver operating characteristic curve. There was a correlation between deterioration and deteriorating respiratory, cardiovascular, neurological, perfusion, inflammatory and metabolic parameters. Logistic regression was the best-performing combination of sensitivity, F1, and interpretability, while gradient boosting was best at overall discrimination. The results illustrate the feasibility of combining physiological, lab, and temporal data to develop an early pediatric risk stratification. To enable clinical use, however, validation with real-world multicenter pediatric data is needed. These models help to escalate monitoring and treatment earlier.
+ER  -
+TY  - JOUR
+TI  - Application of an AI-Based Pediatric Early Warning Score in the Pediatric Emergency Department: Cross-Sectional Study
+PY  - 2026
+PB  - JMIR Publications
+SN  - 2561-326X
+T2  - JMIR Formative Research
+DO  - 10.2196/89306
+UR  - https://doi.org/10.2196/89306
+DA  - 2026-05-19
+AU  - Xie, Wanhua
+C1  - Guangzhou Women and Children's Medical Center, Guangzhou Medical University, outpatient department,No.9 Jinsui Road, Guangzhou Women and Children's Medical Center, Guangzhou; China., Guangzhou, CN
+C1  - Outpatient Department, Guangzhou Women and Children's Medical Center, Guangzhou Medical University, 9 Jinsui Road, Guangzhou, Guangdong, 510623, China, 86 13725370379, 86 2038076020
+AU  - Shi, X
+C1  - Guangzhou Women and Children's Medical Center, Guangzhou Medical University, outpatient department,No.9 Jinsui Road, Guangzhou Women and Children's Medical Center, Guangzhou; China., Guangzhou, CN
+C1  - Pediatric Emergency Department, Guangzhou Women and Children's Medical Center, Guangzhou Medical University, Guangzhou, China
+AU  - , 彭美清
+C1  - Guangzhou Women and Children's Medical Center, Guangzhou Medical University, outpatient department,No.9 Jinsui Road, Guangzhou Women and Children's Medical Center, Guangzhou; China., Guangzhou, CN
+C1  - Outpatient Department, Guangzhou Women and Children's Medical Center, Guangzhou Medical University, 9 Jinsui Road, Guangzhou, Guangdong, 510623, China, 86 13725370379, 86 2038076020
+LA  - en
+KW  - Pediatric Early Warning Score
+KW  - artificial intelligence
+KW  - pediatric emergency department
+KW  - disease severity
+KW  - length of hospital stay
+KW  - hospital costs
+KW  - ICU transfer
+KW  - nursing care
+KW  - resource utilization (health care)
+KW  - respiratory diseases
+KW  - neurological disorders
+KW  - hematologic disorders
+KW  - early warning systems
+KW  - resource allocation
+KW  - quality of care
+KW  - patient safety
+KW  - nursing shortage
+KW  - Guangzhou
+KW  - tertiary care hospital
+VL  - 10
+SP  - e89306
+EP  - e89306
+AB  - BACKGROUND: There are a large number of pediatric emergency patients. Due to the fact that the children cannot describe their own conditions, there is a shortage of nursing staff, it is extremely important to identify the early warning signs of the children's conditions as early as possible. The current targeted care needs to be improved. OBJECTIVE: This study aimed to investigate the application of an artificial intelligence-based pediatric early warning score (PEWS) in the pediatric emergency observation unit, analyze the relationship between PEWS and disease severity , and assess its impact on length of hospital stay and hospitalization costs after admission, so as to provide references for targeted nursing care. METHODS: We performed a retrospective study. A total of 1,233 pediatric patients admitted via the pediatric emergency department of a tertiary specialty hospital in Guangzhou from September 2023 to March 2024 were included. The patients were divided according to the status of the activation of the early-warning group (PEWS score ≥ 1) vs. not triggered [score 0]) during emergency observation. Length of stay and hospitalization costs were compared between the early warning group and the non-early warning group. The differences between groups were performed with the Mann-Whitney U test. We did the multivariable logistic regression to discuss the association of resource utilization metrics and the status of AI-PEWS, adjusted by age, sex and disease category (respiratory, neurological, hematologic). RESULTS: In 1,233 patients, 597 (48.4%) triggered the AI-PEWS (mean score 2.44 ± 1.41), and 636 (51.6%) did not. In the early warning group, 68 children were transferred to the intensive care unit, with a mean PEWS of 3.32 ± 1.73. Compared with the non-early warning group, the early warning group had a longer hospital stay (z = -5.180, P < 0.001) and higher hospitalization costs (z = -6.500, P < 0.001), and the differences between groups were statistically significant (P < 0.001). Among the top three admission categories-respiratory, neurological, and hematologic diseases-children in the PEWS early warning group had significantly longer hospital stays and higher hospitalization costs, with statistically significant differences between groups (P < 0.01). The β coefficient for length of hospital stay was 0.053 (SE=0.010), Waldχ²=5.533, OR=1.055 (95% CI: 1.035-1.075); while the β coefficient for hospitalization costs was 0.001 (SE=0.000), Waldχ²=6.075, OR=1.001 (95% CI: 1.001-1.001). CONCLUSIONS: Compared with the non-early-warning group, the early-warning group had significantly longer hospital stays and higher hospitalization costs; similar patterns were observed within respiratory, neurological, and hematologic disease categories. It shows differences between children who triggered the warning and children who did not, providing a reference for identifying critically ill children and for targeted care.
+ER  -
+TY  - JOUR
+TI  - Electronic Children’s Hospital Early Warning Score: Development and Validation of a Novel Machine Learning Algorithm Predicting Critical Deterioration Events in a Retrospective, Single-Center Cohort
+PY  - 2026
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000004112
+UR  - https://doi.org/10.1097/pcc.0000000000004112
+DA  - 2026-11-13
+AU  - Saleh, Lena
+C1  - Department of Anaesthesia, Harvard Medical School, Boston, MA
+C1  - Department of Anesthesiology, Critical Care, and Pain Medicine, Perioperative and Critical Care-Center for Outcomes Research and Evaluation (PC-CORE), Boston Children’s Hospital, Boston, MA
+AU  - Akhondi‐Asl, Alireza
+C1  - Department of Anaesthesia, Harvard Medical School, Boston, MA
+C1  - Department of Anesthesiology, Critical Care, and Pain Medicine, Perioperative and Critical Care-Center for Outcomes Research and Evaluation (PC-CORE), Boston Children’s Hospital, Boston, MA
+AU  - Kleinman, Monica
+C1  - Department of Anaesthesia, Harvard Medical School, Boston, MA
+C1  - Department of Anesthesiology, Critical Care, and Pain Medicine, Perioperative and Critical Care-Center for Outcomes Research and Evaluation (PC-CORE), Boston Children’s Hospital, Boston, MA
+AU  - Geva, Alon
+C1  - Computational Health Informatics Program, Boston Children’s Hospital, Boston, MA
+C1  - Department of Anaesthesia, Harvard Medical School, Boston, MA
+C1  - Department of Anesthesiology, Critical Care, and Pain Medicine, Perioperative and Critical Care-Center for Outcomes Research and Evaluation (PC-CORE), Boston Children’s Hospital, Boston, MA
+LA  - en
+KW  - early warning scores
+KW  - hospitalized children
+KW  - machine learning prediction models
+KW  - ICU transfer
+KW  - advanced respiratory support
+KW  - electronic health record integration
+KW  - model validation
+ER  -
+TY  - JOUR
+TI  - Predicting transfers to intensive care in children using CEWT and other early warning systems
+PY  - 2023
+PB  - Elsevier BV
+SN  - 2666-5204
+T2  - Resuscitation Plus
+DO  - 10.1016/j.resplu.2023.100540
+UR  - https://doi.org/10.1016/j.resplu.2023.100540
+DA  - 2023-12-30
+AU  - McCaffery, Kevin
+C1  - Queensland Health Patient Safety Centre, Brisbane, Queensland, Australia
+AU  - Carey, Kyle
+C1  - Department of Medicine, University of Chicago, Chicago IL, United States
+AU  - Campbell, Victoria
+C1  - Queensland Health Patient Safety Centre, Brisbane, Queensland, Australia
+AU  - Gifford, Shaune
+C1  - Queensland Health Patient Safety Centre, Brisbane, Queensland, Australia
+AU  - Smith, Kate
+C1  - Queensland Health Patient Safety Centre, Brisbane, Queensland, Australia
+AU  - Edelson, Dana
+C1  - Department of Medicine, University of Chicago, Chicago IL, United States
+AU  - Churpek, Matthew
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison, WI, United States
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison, WI, United States
+AU  - Mayampurath, Anoop
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison, WI, United States
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison, WI, United States
+LA  - en
+KW  - paediatric early warning systems
+KW  - ICU transfer
+KW  - hospitalized children
+KW  - predictive performance
+VL  - 17
+SP  - 100540
+EP  - 100540
+AB  - Background and Objective: The Children's Early Warning Tool (CEWT), developed in Australia, is widely used in many countries to monitor the risk of deterioration in hospitalized children. Our objective was to compare CEWT prediction performance against a version of the Bedside Pediatric Early Warning Score (Bedside PEWS), Between the Flags (BTF), and the pediatric Calculated Assessment of Risk and Triage (pCART). Methods: We conducted a retrospective observational study of all patient admissions to the Comer Children's Hospital at the University of Chicago between 2009-2019. We compared performance for predicting the primary outcome of a direct ward-to-intensive care unit (ICU) transfer within the next 12 h using the area under the receiver operating characteristic curve (AUC). Alert rates at various score thresholds were also compared. Results: Of 50,815 ward admissions, 1,874 (3.7%) experienced the primary outcome. Among patients in Cohort 1 (years 2009-2017, on which the machine learning-based pCART was trained), CEWT performed slightly worse than Bedside PEWS but better than BTF (CEWT AUC 0.74 vs. Bedside PEWS 0.76, P < 0.001; vs. BTF 0.66, P < 0.001), while pCART performed best for patients in Cohort 2 (years 2018-2019, pCART AUC 0.84 vs. CEWT AUC 0.79, P < 0.001; vs. BTF AUC 0.67, P < 0.001; vs. Bedside PEWS 0.80, P < 0.001). Sensitivity, specificity, and positive predictive values varied across all four tools at the examined thresholds for alerts. Conclusion: CEWT has good discrimination for predicting which patients will likely be transferred to the ICU, while pCART performed the best.
+ER  -
+TY  - JOUR
+TI  - Development and Initial Implementation of a Machine-Learning-Based Predictive Index for Critical Deterioration among Hospitalized Children
+PY  - 2020
+PB  - American Academy of Pediatrics
+SN  - 0031-4005
+T2  - PEDIATRICS
+DO  - 10.1542/peds.146.1ma1.11
+UR  - https://doi.org/10.1542/peds.146.1ma1.11
+DA  - 2020-07-01
+AU  - Horvat, Christopher
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Ogoe, Henry
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Butler, Gabriella
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Rubin, Sarah
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Pulver, Celia
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Cote, Stacey
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Warmus, Holly
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Kantawala, Sajel
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Dolinich, Heidilyn
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Marasco, Denee
+C1  - (1)UPMC Children's Hospital of Pittsburgh, Pittsburgh, PA
+AU  - Suresh, Srinivasan
+C1  - (2)UPMC Children's Hospital of Pittsburgh, Wexford, PA
+LA  - en
+KW  - hospitalized children
+KW  - pediatric intensive care
+KW  - machine learning
+KW  - predictive index
+KW  - early warning systems
+KW  - clinical deterioration
+VL  - 146
+IS  - 1_MeetingAbstract
+SP  - 11
+EP  - 12
+ER  -
+TY  - CHAP
+TI  - Using Data-Driven Machine Learning to Predict Unplanned ICU Transfers with Critical Deterioration from Electronic Health Records
+PY  - 2022
+PB  - IOS Press
+SN  - 0926-9630
+T2  - Studies in health technology and informatics
+DO  - 10.3233/shti220160
+UR  - https://doi.org/10.3233/shti220160
+DA  - 2022-06-06
+AU  - Shi, Lingyun
+C1  - Department of Biomedical Informatics, CHOP
+C1  - Tsui Laboratory, Children’s Hospital of Philadelphia (CHOP)
+AU  - Muthu, Naveen
+C1  - Department of Biomedical Informatics, CHOP
+C1  - University of Pennsylvania Perelman School of Medicine
+C1  - Department of Biomedical Informatics, CHOP; University of Pennsylvania Perelman School of Medicine
+AU  - Shaeffer, Gerald
+C1  - Department of Biomedical Informatics, CHOP
+AU  - Sun, Yujie
+C1  - Department of Biomedical Informatics, CHOP
+C1  - Tsui Laboratory, Children’s Hospital of Philadelphia (CHOP)
+AU  - Herrera, Victor
+C1  - Department of Biomedical Informatics, CHOP
+C1  - Tsui Laboratory, Children’s Hospital of Philadelphia (CHOP)
+AU  - Tsui, Fuchiang
+C1  - Department of Biomedical Informatics, CHOP
+C1  - Tsui Laboratory, Children’s Hospital of Philadelphia (CHOP)
+LA  - en
+KW  - unplanned ICU transfer
+KW  - hospitalized children
+KW  - electronic health records
+KW  - XGBoost
+KW  - clinical decision support
+KW  - high-risk patient identification
+VL  - 290
+SP  - 660
+EP  - 664
+AB  - OBJECTIVE: We aimed to develop a data-driven machine learning model for predicting critical deterioration events from routinely collected EHR data in hospitalized children. MATERIALS: This retrospective cohort study included all pediatric inpatients hospitalized on a medical or surgical ward between 2014-2018 at a quaternary children's hospital. METHODS: We developed a large data-driven approach and evaluated three machine learning models to predict pediatric critical deterioration events. We evaluated the models using a nested, stratified 10-fold cross-validation. The evaluation metrics included C-statistic, sensitivity, and positive predictive value. We also compared the machine learning models with patients identified as high-risk Watchers by bedside clinicians. RESULTS: The study included 57,233 inpatient admissions from 34,976 unique patients. 3,943 variables were identified from the EHR data. The XGBoost model performed best (C-statistic=0.951, CI: 0.946 ∼ 0.956). CONCLUSIONS: Our data-driven machine learning models accurately predicted patient deterioration. Future sociotechnical analysis will inform deployment within the clinical setting.
+ER  -
+TY  - CPAPER
+TI  - OP–253 Artificial intelligence in pediatric early warning systems: a bibliometric analysis
+PY  - 2026
+PB  - BMJ
+SN  - 2399-9772
+T2  - BMJ Paediatrics Open
+DO  - 10.1136/bmjpo-2026-epa-unepsa.249
+UR  - https://doi.org/10.1136/bmjpo-2026-epa-unepsa.249
+DA  - 2026-10-01
+AU  - Akoglu, Bengisu
+C1  - Istanbul Gelisim University, Faculty of Health Sciences, Department of Nursing
+AU  - Şimşek, Ayşegül
+C1  - Marmara University, Faculty of Health Sciences, Department of Pediatric Nursing
+LA  - en
+KW  - paediatric early warning systems
+KW  - artificial intelligence
+KW  - clinical deterioration prediction
+KW  - machine learning
+KW  - clinical decision support systems
+KW  - electronic health records
+KW  - research trends
+SP  - A162.2
+EP  - A162
+AB  - Aim The aim of this study is to examine the scientific literature on artificial intelligence applications in pediatric early warning systems using bibliometric methods, and to reveal the development process of the field, research trends, thematic structure, and the transformation towards AI-supported clinical deterioration prediction systems. Material and Method The study was conducted using a bibliometric analysis design. Data were obtained from the Web of Science Core Collection database. Literature searches were conducted between February 2026 and May 2026; keywords related to pediatric early warning systems, artificial intelligence, machine learning, and clinical decision support systems were used. Original research articles in English that met the inclusion criteria were included in the analysis. VOSviewer software was used for bibliometric analyses. Publication trends, country distributions, thematic structures, keyword networks, and research focuses were evaluated. Results The analysis identified a total of 37 publications. A significant increase in the number of publications was observed, particularly after 2018. The United States produced the most publications, followed by South Korea and the United Kingdom. The literature focused on four main thematic areas: traditional pediatric early warning systems, artificial intelligence and machine learning-based clinical deterioration prediction, and electronic health record integration and application. Systems such as pDEWS, pCART, and AutoPEWS were found to be particularly useful in predicting unplanned intensive care unit transfers and clinical deterioration. Conclusion Pediatric early warning systems have evolved over time from traditional rule-based scoring systems to AI-powered, data-driven, and multidisciplinary clinical decision support systems. Electronic health records, deep learning algorithms, and real-time prediction systems have become increasingly central to the literature.
+ER  -
+TY  - JOUR
+TI  - Development and External Validation of a Machine Learning Model for Prediction of Potential Transfer to the PICU
+PY  - 2022
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000002965
+UR  - https://doi.org/10.1097/pcc.0000000000002965
+DA  - 2022-04-21
+AU  - Mayampurath, Anoop
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Sanchez-Pinto, Lazaro
+C1  - Department of Pediatrics, Ann & Robert H. Lurie Children’s Hospital of Chicago, Chicago, IL
+AU  - Hegermiller, Emma
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Erondu, Amarachi
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Carey, Kyle
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Jani, Priti
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Gibbons, Robert
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Edelson, Dana
+C1  - Department of Pediatrics, University of Chicago, Chicago, IL
+AU  - Churpek, Matthew
+C1  - Department of Medicine, University of Chicago, Chicago, IL
+C1  - Department of Medicine, University of Wisconsin-Madison, Madison, WI
+LA  - en
+KW  - clinical deterioration prediction
+KW  - machine learning
+KW  - gradient boosted machine
+KW  - early warning scores
+KW  - hospitalized children
+KW  - vital signs
+KW  - laboratory findings
+KW  - external validation
+KW  - electronic health records
+VL  - 23
+IS  - 7
+SP  - 514
+EP  - 523
+AB  - OBJECTIVES: Unrecognized clinical deterioration during illness requiring hospitalization is associated with high risk of mortality and long-term morbidity among children. Our objective was to develop and externally validate machine learning algorithms using electronic health records for identifying ICU transfer within 12 hours indicative of a child's condition. DESIGN: Observational cohort study. SETTING: Two urban, tertiary-care, academic hospitals (sites 1 and 2). PATIENTS: Pediatric inpatients (age <18 yr). INTERVENTIONS: None. MEASUREMENT AND MAIN RESULTS: Our primary outcome was direct ward to ICU transfer. Using age, vital signs, and laboratory results, we derived logistic regression with regularization, restricted cubic spline regression, random forest, and gradient boosted machine learning models. Among 50,830 admissions at site 1 and 88,970 admissions at site 2, 1,993 (3.92%) and 2,317 (2.60%) experienced the primary outcome, respectively. Site 1 data were split longitudinally into derivation (2009-2017) and validation (2018-2019), whereas site 2 constituted the external test cohort. Across both sites, the gradient boosted machine was the most accurate model and outperformed a modified version of the Bedside Pediatric Early Warning Score that only used physiologic variables in terms of discrimination ( C -statistic site 1: 0.84 vs 0.71, p < 0.001; site 2: 0.80 vs 0.74, p < 0.001), sensitivity, specificity, and number needed to alert. CONCLUSIONS: We developed and externally validated a novel machine learning model that identifies ICU transfers in hospitalized children more accurately than current tools. Our model enables early detection of children at risk for deterioration, thereby creating opportunities for intervention and improvement in outcomes.
+ER  -
+TY  - ABST
+TI  - MULTILABEL DEEP LEARNING-BASED CLASSIFICATION OF CRITICAL DETERIORATION AMONG HOSPITALIZED CHILDREN
+PY  - 2023
+PB  - Lippincott Williams & Wilkins
+SN  - 0090-3493
+T2  - Critical Care Medicine
+DO  - 10.1097/01.ccm.0001000988.16192.03
+UR  - https://doi.org/10.1097/01.ccm.0001000988.16192.03
+DA  - 2023-12-14
+AU  - Mayampurath, Anoop
+C1  - University of Wisconsin Madison, IL
+AU  - Sahu, Harsh
+C1  - University of Wisconsin Madison
+AU  - Carey, Kyle
+C1  - University of Chicago
+AU  - Bashiri, Fereshteh
+C1  - University of Wisconsin Madison
+AU  - Jani, Priti
+C1  - University of Chicago Comer Children’s Hospital
+AU  - Afshar, Majid
+C1  - University of Wisconsin - Madison
+AU  - Churpek, Matthew
+C1  - University of Wisconsin School of Medicine and Public Health, Madison, WI
+LA  - en
+KW  - multi-label classification
+KW  - pediatric intensive care
+KW  - mechanical ventilation
+KW  - vasoactive infusions
+KW  - in-hospital mortality
+KW  - recurrent neural networks
+KW  - hospitalized children
+KW  - vital signs
+KW  - fraction of inspired oxygen
+KW  - hospital location
+KW  - risk stratification
+KW  - early warning systems
+KW  - hospital readmission risk
+KW  - length of hospital stay
+KW  - hospital discharge
+VL  - 52
+IS  - 1
+SP  - S325
+EP  - S325
+ER  -
+TY  - JOUR
+TI  - From scores to signals: evolution and innovations in pediatric early warning systems
+PY  - 2026
+PB  - Korean Society of Critical Care Medicine
+SN  - 2586-6052
+T2  - Acute and Critical Care
+DO  - 10.4266/acc.004475
+UR  - https://doi.org/10.4266/acc.004475
+DA  - 2026-05-20
+AU  - Jang, Wonjin
+C1  - Department of Biomedical Engineering, Seoul National University College of Medicine, Seoul, Korea
+C1  - Department of Pediatrics, Seoul National University Hospital, Seoul, Korea
+AU  - Lee, Bongjin
+C1  - Department of Pediatrics, Seoul National University Hospital, Seoul, Korea
+LA  - en
+KW  - Pediatric Early Warning Score
+KW  - rapid response system
+KW  - clinical deterioration
+KW  - hospitalized children
+KW  - artificial intelligence
+KW  - continuous patient monitoring
+KW  - clinical decision support
+KW  - risk detection
+KW  - predictive monitoring
+VL  - 41
+IS  - 2
+SP  - 252
+EP  - 261
+AB  - Early identification of clinical deterioration in hospitalized children is essential to improve outcomes and prevent critical events. Over the past two decades, structured approaches such as pediatric early warning scores and rapid response systems have provided a framework for systematic risk detection in general wards. More recently, artificial intelligence and continuous monitoring technologies have begun to transform this field, offering the potential for more timely and accurate recognition of subtle changes in patient status. Despite these advances, challenges remain before seamless integration of these technologies into routine clinical decision-making can be achieved. This review explores the evolution of pediatric early warning systems and examines how emerging innovations may shape the future of predictive monitoring and clinical decision support in pediatric care.
+ER  -
+TY  - JOUR
+TI  - DEVELOPING AN EHR-EMBEDDED DIGITAL SAFETY NET TO REDUCE ACUTE CARE CRITICAL DETERIORATION EVENTS
+PY  - 2026
+PB  - Lippincott Williams & Wilkins
+SN  - 0090-3493
+T2  - Critical Care Medicine
+DO  - 10.1097/01.ccm.0001187400.43106.e3
+UR  - https://doi.org/10.1097/01.ccm.0001187400.43106.e3
+DA  - 2026-03-03
+AU  - Taylor, Warren
+C1  - Golisano Children’s Hospital
+AU  - Butler, Gabriella
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Hochheiser, Harry
+C1  - University of Pittsburgh Department of Biomedical Informatics
+AU  - Marcinick, Adrienne
+C1  - UPMC Children’s Hospital of Pittsburgh Health Informatics Division
+AU  - Pulver, Celia
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Warmus, Holly
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Cote, Stacey
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Hahner, Sheila
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Suresh, Srinivasan
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Rosen, Johanna
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Bricker, Kelly
+C1  - UPMC Children’s Hospital of Pittsburgh
+AU  - Clark, RS
+C1  - Department of Critical Care Medicine, Safar Center for Resuscitation Research, John G. Rangos Research Center, UPMC Children’s Hospital of Pittsburgh, University of Pittsburgh School of Medicine, Pittsburgh, PA 15224, USA
+AU  - Kochanek, Patrick
+C1  - Department of Critical Care Medicine, Safar Center for Resuscitation Research, John G. Rangos Research Center, UPMC Children’s Hospital of Pittsburgh, University of Pittsburgh School of Medicine, Pittsburgh, PA 15224, USA
+AU  - Carcillo, Joseph
+C1  - Children’s Hospital of Pittsburgh of University of Pittsburgh Medical Center
+AU  - Horvat, Christopher
+C1  - University of Pittsburgh, Pittsburgh, PA
+LA  - en
+KW  - pediatric acute care
+KW  - sepsis screening
+KW  - cardiac arrest
+KW  - in-hospital mortality
+KW  - random forest
+KW  - nursing assessment
+KW  - clinical decision support
+KW  - PDSA cycle
+KW  - children's hospitals
+KW  - ICU transfer
+KW  - workflow integration
+VL  - 54
+IS  - 3S
+ER  -
+TY  - JOUR
+TI  - Early prediction of unplanned critical care transfers in children using EHR-based ensemble machine learning
+PY  - 2026
+PB  - University of Oxford
+SN  - 2574-2531
+T2  - JAMIA Open
+DO  - 10.1093/jamiaopen/ooag105
+UR  - https://doi.org/10.1093/jamiaopen/ooag105
+DA  - 2026-05-05
+AU  - Tweedy, Eamonn
+C1  - Tsui Laboratory, Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+AU  - Mehta, Sanjiv
+C1  - Department of Anesthesiology and Critical Care Medicine, University of Pennsylvania , Philadelphia, PA 19104, United States
+C1  - Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+C1  - Division of Critical Care Medicine, Department of Anesthesiology and Critical Care Medicine, Children’s Hospital of Philadelphia , Philadelphia, PA 19104, United States
+AU  - V, Mark
+C1  - Department of Pediatrics, Emory University School of Medicine , Atlanta, GA 30322, United States
+C1  - Information Systems and Technology, Children’s Healthcare of Atlanta , Atlanta, GA 30329, United States
+AU  - Herrera, Victor
+C1  - Tsui Laboratory, Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+AU  - Shi, Helen
+C1  - Tsui Laboratory, Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+AU  - Shaeffer, Gerald
+C1  - Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+AU  - Nishisaki, Akira
+C1  - Department of Anesthesiology and Critical Care Medicine, University of Pennsylvania , Philadelphia, PA 19104, United States
+C1  - Division of Critical Care Medicine, Department of Anesthesiology and Critical Care Medicine, Children’s Hospital of Philadelphia , Philadelphia, PA 19104, United States
+AU  - Muthu, Naveen
+C1  - Department of Pediatrics, Emory University School of Medicine , Atlanta, GA 30322, United States
+C1  - Information Systems and Technology, Children’s Healthcare of Atlanta , Atlanta, GA 30329, United States
+AU  - Tsui, Fuchiang
+C1  - Department of Anesthesiology and Critical Care Medicine, University of Pennsylvania , Philadelphia, PA 19104, United States
+C1  - Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+C1  - Department of Biostatistics, Epidemiology, and Informatics, University of Pennsylvania , Philadelphia, PA 19104, United States
+C1  - Tsui Laboratory, Department of Biomedical and Health Informatics, Children’s Hospital of Philadelphia , Philadelphia, PA 19146, United States
+LA  - en
+KW  - unplanned ICU transfer
+KW  - pediatric intensive care
+KW  - early warning systems
+KW  - ensemble learning
+KW  - extreme gradient boosting
+KW  - clinical deterioration prediction
+KW  - pediatric ward
+KW  - model parsimony
+VL  - 9
+IS  - 3
+SP  - ooag105
+EP  - ooag105
+AB  - Background: Early recognition of unplanned ICU transfer is critical for improving outcomes, yet existing pediatric warning systems lack accuracy and timeliness. We developed machine learning models predicting unplanned ICU transfer up to 24 hours in advance. Methods: We conducted a retrospective cohort study using electronic health record data at a quaternary-care children's hospital with 175 PICU/NICU beds. Patients aged 0-24 years admitted to medical or surgical wards for ≥30 hours between 2019 and 2024 were included. The cohort was divided into development (2019-2022) and external validation (2023-2024). The F-WIN model is an ensemble of extreme gradient-boosting models trained at varying prediction horizons (1-24 hours). The primary outcome was unplanned transfer to PICU/NICU, defined as transfer followed by clinical deterioration within 12 hours, including death, administration of vasopressors or inotropes, intubation, or new non-invasive ventilation. We compared F-WIN's performance with the bedside Pediatric Early Warning System and the Watcher and Clinician Concern programs. Metrics included areas under the receiver operating characteristic (AUROC) and precision-recall curve (AUPRC). Results: Among 72 419 floor stays (49 283 patients) in the full dataset, 816 stays (1.1%) involving 769 patients (1.6%) ended in unplanned ICU transfer. Using 647 variables, F-WIN achieved strong discrimination across horizons (8-hour AUROC: 0.93; [95%CI, 0.91-0.95], AUPRC: 0.36 [95%CI, 0.29-0.43]); 24-hour AUROC: 0.91 ([95%CI, 0.89-0.93], AUPRC: 0.22 [95%CI, 0.17-0.29]) and outperformed all comparators. A parsimonious model preserved performance (24-hour P = .17; 8-hour P = .06). Conclusions: F-WIN accurately predicted unplanned transfer up to 24 hours in advance, outperforming existing tools. A parsimonious model maintained similar performance.
+ER  -
+TY  - JOUR
+TI  - Machine learning based early mortality prediction in the emergency department
+PY  - 2021
+PB  - Elsevier BV
+SN  - 1386-5056
+T2  - International Journal of Medical Informatics
+DO  - 10.1016/j.ijmedinf.2021.104570
+UR  - https://doi.org/10.1016/j.ijmedinf.2021.104570
+DA  - 2021-09-08
+AU  - Li, Cong
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China; Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China
+C1  - Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+AU  - Zhang, Zhuo
+C1  - Emergency Department, West China Hospital, Sichuan University, Chengdu, China
+AU  - Ren, Yazhou
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China. Electronic address: yazhou.ren@uestc.edu.cn
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+AU  - Nie, Hu
+C1  - Emergency Department, West China Hospital, Sichuan University, Chengdu, China. Electronic address: dr.hu.nie@gmail.com
+C1  - Emergency Department, West China Hospital, Sichuan University, Chengdu, China
+AU  - Lei, Yuqing
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+AU  - Qiu, Hang
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China; Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China
+C1  - Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+AU  - Xu, Zenglin
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China; Harbin Institute of Technology Shenzhen, Shenzhen, Guangdong, China
+C1  - Harbin Institute of Technology Shenzhen, Shenzhen, Guangdong, China
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+AU  - Pu, Xiaorong
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China; Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China. Electronic address: puxiaor@uestc.edu.cn
+C1  - Big Data Research Center, University of Electronic Science and Technology of China, Chengdu, China
+C1  - School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China
+LA  - en
+KW  - early mortality prediction
+KW  - emergency department patients
+KW  - clinical deterioration
+KW  - high-risk patient identification
+KW  - vital signs
+KW  - laboratory testing
+KW  - electronic health records
+KW  - feature engineering
+KW  - LightGBM
+KW  - clinical decision support
+VL  - 155
+SP  - 104570
+EP  - 104570
+ER  -
+TY  - JOUR
+TI  - Development of a deep learning model that predicts critical events of pediatric patients admitted to general wards
+PY  - 2024
+PB  - Nature Portfolio
+SN  - 2045-2322
+T2  - Scientific Reports
+DO  - 10.1038/s41598-024-55528-1
+UR  - https://doi.org/10.1038/s41598-024-55528-1
+DA  - 2024-02-27
+AU  - Jeon, Yonghyuk
+C1  - Department of Pediatrics, Seoul National University College of Medicine, Seoul National University Hospital, 101, Daehak-ro, Jongno-gu, Seoul, 03080, Korea
+AU  - Kim, You
+C1  - Department of Pediatrics, National Medical Center, Seoul, Republic of Korea
+AU  - Jang, Wonjin
+C1  - Department of Pediatrics, Seoul National University College of Medicine, Seoul National University Hospital, 101, Daehak-ro, Jongno-gu, Seoul, 03080, Korea
+AU  - Park, June
+C1  - Department of Pediatrics, Seoul National University College of Medicine, Seoul National University Hospital, 101, Daehak-ro, Jongno-gu, Seoul, 03080, Korea
+AU  - Lee, Bongjin
+C1  - Department of Pediatrics, Seoul National University College of Medicine, Seoul National University Hospital, 101, Daehak-ro, Jongno-gu, Seoul, 03080, Korea. pedbjl@snu.ac.kr
+C1  - Innovative Medical Technology Research Institute, Seoul National University Hospital, Seoul, Republic of Korea. pedbjl@snu.ac.kr
+C1  - Innovative Medical Technology Research Institute, Seoul National University Hospital, Seoul, Republic of Korea
+LA  - en
+KW  - pediatric patients
+KW  - deep learning
+KW  - cardiopulmonary resuscitation
+KW  - unplanned ICU transfer
+KW  - mortality prediction
+KW  - vital signs
+KW  - general wards
+KW  - early detection of deterioration
+VL  - 14
+IS  - 1
+SP  - 4707
+EP  - 4707
+AB  - Early detection of deteriorating patients is important to prevent life-threatening events and improve clinical outcomes. Efforts have been made to detect or prevent major events such as cardiopulmonary resuscitation, but previously developed tools are often complicated and time-consuming, rendering them impractical. To overcome this problem, we designed this study to create a deep learning prediction model that predicts critical events with simplified variables. This retrospective observational study included patients under the age of 18 who were admitted to the general ward of a tertiary children's hospital between 2020 and 2022. A critical event was defined as cardiopulmonary resuscitation, unplanned transfer to the intensive care unit, or mortality. The vital signs measured during hospitalization, their measurement intervals, sex, and age were used to train a critical event prediction model. Age-specific z-scores were used to normalize the variability of the normal range by age. The entire dataset was classified into a training dataset and a test dataset at an 8:2 ratio, and model learning and testing were performed on each dataset. The predictive performance of the developed model showed excellent results, with an area under the receiver operating characteristics curve of 0.986 and an area under the precision-recall curve of 0.896. We developed a deep learning model with outstanding predictive power using simplified variables to effectively predict critical events while reducing the workload of medical staff. Nevertheless, because this was a single-center trial, no external validation was carried out, prompting further investigation.
+ER  -
+TY  - JOUR
+TI  - A machine learning model for early warning of treatment failure in autoimmune hepatitis: a 10-year real-world study
+PY  - 2026
+PB  - BioMed Central
+SN  - 1472-6947
+T2  - BMC Medical Informatics and Decision Making
+DO  - 10.1186/s12911-026-03904-4
+UR  - https://doi.org/10.1186/s12911-026-03904-4
+DA  - 2026-10-20
+AU  - Zhou, Shujie
+C1  - Department of Infectious Diseases, Key Laboratory of Viral Hepatitis of Hunan, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, China
+AU  - Yang, Yongwen
+C1  - Department of Clinical Laboratory, Xiangya Hospital, Central South University, No. 87 Xiangya Road, Kaifu District, Changsha, Hunan, 410008, P.R. China
+AU  - Zheng, Yixiang
+C1  - Department of Infectious Diseases, Key Laboratory of Viral Hepatitis of Hunan, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, China
+AU  - Huang, Zebing
+C1  - Department of Infectious Diseases, Key Laboratory of Viral Hepatitis of Hunan, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, China
+C1  - Nation Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, P.R. China
+AU  - Yi, Panpan
+C1  - Department of Infectious Diseases, Key Laboratory of Viral Hepatitis of Hunan, Center for Interdisciplinary Research in Traditional Chinese Medicine, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, P.R. China
+C1  - Department of Infectious Diseases, Key Laboratory of Viral Hepatitis of Hunan, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, China
+C1  - Nation Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, Changsha, Hunan, 410008, P.R. China
+LA  - en
+KW  - autoimmune hepatitis
+KW  - treatment failure prediction
+KW  - early warning model
+KW  - gradient boosting
+KW  - SHAP
+KW  - alanine aminotransferase
+KW  - cholestasis
+KW  - hepatic functional reserve
+KW  - Child-Pugh score
+KW  - MELD score
+KW  - risk stratification
+KW  - end-stage liver disease
+KW  - immunosuppression
+AB  - Autoimmune hepatitis (AIH) can progress rapidly to end-stage liver disease without timely remission. Interpatient heterogeneity and severe presentations often preclude standard immunosuppression, increasing early clinical deterioration in hospitalized patients even with standard care. We developed and independently validated a machine-learning model to predict treatment failure risk upon admission. We conducted a dual-cohort study comprising a retrospective discovery cohort ( n = 314, 2017–2025) and a consecutive temporal validation cohort ( n = 66, 2025–2026). Following ensemble-based feature selection, 13 machine-learning algorithms were evaluated. The optimal model was interpreted using SHapley Additive exPlanations (SHAP) and benchmarked against the conventional Model for End-Stage Liver Disease (MELD) and Child-Pugh score. Seven predictors were identified: alanine aminotransferase (ALT), total bile acid (TBA), Child-Pugh score, immunoglobulin M (IgM), total bilirubin (TBil), alkaline phosphatase (ALP), and gamma-glutamyl transferase (GGT). The Gradient Boosting Machine (GBM) achieved superior discrimination (AUC = 0.762), significantly outperforming MELD (AUC = 0.555) and Child-Pugh (AUC = 0.611) scores, with satisfactory calibration and clinical utility. Predictive efficacy was maintained in the temporal validation cohort (AUC = 0.755). SHAP analysis revealed a dual biological trade-off: pronounced inflammatory activity (elevated ALT) inversely correlated with treatment failure risk, whereas severe cholestasis and impaired hepatic reserve drove adverse outcomes. This non-invasive GBM model quantifies the complex clinical interplay among active inflammation, cholestatic severity, and depleted hepatic reserve. Overcoming limitations of static scoring systems, it provides a reliable, actionable tool for personalized risk stratification and preemptive therapeutic decision-making in heterogeneous AIH patients upon index admission.
+ER  -
+TY  - JOUR
+TI  - Development and validation of a deep-learning-based pediatric early warning system: A single-center study
+PY  - 2021
+PB  - Elsevier BV
+SN  - 2319-4170
+T2  - Biomedical Journal
+DO  - 10.1016/j.bj.2021.01.003
+UR  - https://doi.org/10.1016/j.bj.2021.01.003
+DA  - 2021-01-18
+AU  - Park, Seong
+C1  - Department of Pediatrics, Asan Medical Center Children's Hospital, College of Medicine, University of Ulsan, Seoul, Republic of Korea
+AU  - Cho, Kyung-Jae
+C1  - VUNO, 6F-507 Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
+AU  - Kwon, Oyeon
+C1  - VUNO, 6F-507 Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
+AU  - Park, Hyunho
+C1  - VUNO, 6F-507 Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
+AU  - Lee, Yeha
+C1  - VUNO, 6F-507 Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
+AU  - Shim, Woo
+C1  - Department of Department of Medical Science, Asan Medical Institute of Convergence Science and Technology, Asan Medical Center, University of Ulsan College of Medicine, Seoul, Republic of Korea
+AU  - Park, Chae
+C1  - Department of Department of Medical Science, Asan Medical Institute of Convergence Science and Technology, Asan Medical Center, University of Ulsan College of Medicine, Seoul, Republic of Korea
+AU  - Jhang, Won
+C1  - Department of Pediatrics, Asan Medical Center Children's Hospital, College of Medicine, University of Ulsan, Seoul, Republic of Korea. Electronic address: wkjhang@amc.seoul.kr
+C1  - Department of Pediatrics, Asan Medical Center Children's Hospital, College of Medicine, University of Ulsan, Seoul, Republic of Korea
+LA  - en
+KW  - paediatric early warning systems
+KW  - deep learning
+KW  - clinical deterioration prediction
+KW  - rapid response teams
+KW  - Pediatric Early Warning Score
+KW  - pediatric intensive care
+KW  - general ward patients
+VL  - 45
+IS  - 1
+SP  - 155
+EP  - 168
+AB  - BACKGROUND: Early detection and prompt intervention for clinically deteriorating events are needed to improve clinical outcomes. There have been several attempts at this, including the introduction of rapid response teams (RRTs) with early warning scores. We developed a deep-learning-based pediatric early warning system (pDEWS) and validated its performance. METHODS: This single-center retrospective observational cohort study reviewed, 50,019 pediatric patients admitted to the general ward in a tertiary-care academic children's hospital from January 2012 to December 2018. They were split by admission date into a derivation and a validation cohort. We developed a pDEWS for the early prediction of cardiopulmonary arrest and unexpected ward-to-pediatric intensive care unit (PICU) transfer. Then, we validated this system by comparing modified pediatric early warning score (PEWS), random forest (RF); an ensemble model of multiple decision trees and logistic regression (LR); a statistical model that uses a logistic function. RESULTS: For predicting cardiopulmonary arrest, the pDEWS (area under the receiver operating characteristic curve (AUROC), 0.923) outperformed modified PEWS (AUROC, 0.769) and reduced the mean alarm count per day (MACPD) and number needed to examine (NNE) by 82.0% (from 46.7 to 8.4 MACPD) and 89.5% (from 0.303 to 0.807), respectively. Furthermore, for predicting unexpected ward-to-PICU transfer pDEWS also showed superior performance compared to existing methods. CONCLUSION: Our study showed that pDEWS was superior to the modified PEWS and prediction models using RF and LR. This study demonstrates that the integration of the pDEWS into RRTs could increase operational efficiency and improve clinical outcomes.
+ER  -
+TY  - JOUR
+TI  - Developing useful early warning and prognostic scores for COVID-19
+PY  - 2021
+PB  - Oxford University Press
+SN  - 0032-5473
+T2  - Postgraduate Medical Journal
+DO  - 10.1136/postgradmedj-2021-140086
+UR  - https://doi.org/10.1136/postgradmedj-2021-140086
+DA  - 2021-05-28
+AU  - Coughlan, Charles
+C1  - Department of Tropical and Infectious Diseases, University College London Hospitals NHS Foundation Trust , London, UK
+C1  - Global Digital Health Unit, Department of Primary Care and Public Health, Imperial College London , London, UK
+AU  - Rahman, Shati
+C1  - Global Digital Health Unit, Department of Primary Care and Public Health, Imperial College London , London, UK
+AU  - Honeyford, Kate
+C1  - Global Digital Health Unit, Department of Primary Care and Public Health, Imperial College London , London, UK
+AU  - Costelloe, Céire
+C1  - Global Digital Health Unit, Department of Primary Care and Public Health, Imperial College London , London, UK
+LA  - en
+KW  - early warning scores
+KW  - COVID-19 pandemic
+KW  - clinical deterioration
+KW  - prognosis
+KW  - National Early Warning Score
+KW  - NEWS2
+KW  - machine learning
+KW  - electronic health records
+KW  - intensive care unit admission
+KW  - mortality prediction
+KW  - external validation
+KW  - clinical decision support
+KW  - healthcare resource allocation
+KW  - health system capacity
+KW  - sepsis
+KW  - chronic obstructive pulmonary disease
+VL  - 97
+IS  - 1150
+SP  - 477
+EP  - 480
+AB  - Early warning or ‘track-and-trigger’ scores (EWSs) are used to identify the deteriorating patient and reduce unwarranted variation in the incidence of adverse events.1 They were developed to enable timely escalation of sick patients to medical staff and are used in everyday clinical practice to guide changes in clinical management, admission to intensive care units (ICUs) and initiation of end-of-life care. Early track-and-trigger scores were based on aggregate vital signs; many have been externally validated in hospital and prehospital settings as predictors of ICU admission and survival for sepsis,2 exacerbations of chronic obstructive pulmonary disease3 and trauma.4 Machine learning and the rollout of integrated electronic health records have accelerated the development of sophisticated EWSs incorporating blood test and imaging results. These scores may provide ‘real-time’ information about ongoing clinical deterioration or a more rounded overall assessment of prognosis. Some of these tools may improve outcomes in patients with life-threatening pathology,5 but others are methodologically flawed and may have no or even adverse effects on patient care.1 EWSs lose their salience when they fail to identify deteriorating patients and when staffing and resource limitations in overstretched healthcare systems prevent clinicians from taking timely action. The COVID-19 pandemic has placed immense pressure on health systems across the world, and adults with COVID-19 may deteriorate rapidly and unexpectedly.6 There is widespread concern that existing EWSs may underestimate illness severity in patients with COVID-19, providing clinicians with false reassurance and thus delaying treatment escalation.7 8 Several groups have therefore sought to assess the utility of existing track-and-trigger scores and develop and validate novel tools for adults with COVID-19. This article will outline the pitfalls of existing EWSs for adult patients with COVID-19, highlight key findings from studies of novel EWSs for COVID-19 and discuss the ideal properties of a track-and-trigger score for COVID-19 suitable for use around the world. The first EWS emerged in the late 1990s. Early versions assigned numerical values to different vital signs, and other factors such as clinical intuition, with aggregate scores triggering escalation to medical staff. They were designed primarily to reduce the incidence of avoidable in-hospital cardiac arrests in ward settings by enabling timely transfer of sick patients to ICU. Scores were developed with poor methodological rigour and in a haphazard fashion with local and regional variations, until regulatory bodies and professional organisations pressed for and developed standardised tools. For example, in the UK, the Royal College of Physicians developed the National Early Warning Score (NEWS), which was launched in 2012 and soon became mandatory in National Health Service hospitals.9 To reflect differences in physiological norms, distinct EWSs have been developed for adult, paediatric and obstetric populations. In recent years, novel or adapted scores have focused on different outcomes, such as cause-specific or all-cause mortality, and have been designed for use in different settings (such as the emergency department (ED) and in primary and prehospital care). There is some evidence that implementation of EWSs improves outcomes for patients with sepsis,10 and several studies support their utility in identifying critical illness in hospital and prehospital settings.11 12 EWSs also provide a common language for ‘sickness’ and aid triage and resource allocation, particularly in a pandemic setting. Nonetheless, frontline professionals are aware of their pitfalls, particularly for those scores based on physiological parameters. Isolated values must be interpreted with regard to trajectory and placed within a clinical context—junior doctors are often informed of a patient ‘triggering’ when they have had a high score for hours or even days and already been reviewed. EWS based on vital signs can also provide false reassurance; shocked patients on beta blockers may not mount a tachycardia, and patients with acute renal failure may show no respiratory, cardiovascular or neurological compromise despite requiring urgent renal replacement therapy. Where clinically appropriate, the deteriorating patient with COVID-19 requires urgent clinical review to determine the need for non-invasive ventilation (NIV) or intubation and mechanical ventilation (IMV). Delays in accessing these time-critical interventions may result in adverse outcomes. Depending on the patient’s age, comorbidities, level of frailty and the nature of their acute illness, their ceiling of care may be limited to NIV or even ward-based treatment, in which case deterioration may represent a terminal event and prompt a switch to end-of-life care. Clinical signs of deterioration in hospitalised adults with COVID-19 include a rising oxygen requirement, raised respiratory rate, use of accessory muscles of respiration and altered mental state. In NEWS2, the most widely used EWS in the UK, supplemental oxygen therapy scores two points, but once a patient is on oxygen this score does not change to reflect flow rate or oxygen delivery device. Work of breathing is not included in NEWS2, though it has been used as an inclusion criterion for NIV in COVID-19.13 NEWS2 was developed with a focus on sepsis and therefore assigns significant value to tachycardia and hypotension. However, cardiovascular compromise is relatively uncommon in moderate to severe COVID-19 and may indicate additional pathology such as bacterial sepsis or pulmonary embolism.14 While respiratory rate may rise as patients with COVID-19 deteriorate, there are widespread reports of ‘happy hypoxia’ in which the typical physiological response (tachypnoea and increased work of breathing) to and subjective experience of hypoxia (dyspnoea) are absent.15 16 A recent report suggesting that pulse oximetry monitoring may underestimate the frequency of hypoxaemia in black patients is of particular concern in the context of COVID-19.17 Various research groups have investigated whether existing scores can accurately identify hospitalised patients with COVID-19 who are at risk of clinical deterioration. Several studies have suggested that EWSs such as NEWS2 and the quick Sequential (Sepsis-related) Organ Failure Assessment, and prognostic tools such as CURB-65 perform poorly in cohorts of inpatients with COVID-19.18 19 This has spurred the development of dozens of bespoke early warning and prognostic scores for COVID-19 through retrospective multivariable logistic regression of patient-level data. While outcomes of interest and time horizons vary, most models have combined vital signs with demographic factors, comorbidities and laboratory and imaging indices which reflect risk factors for severe disease or death. Variables of interest have typically been identified by expert clinicians or derived from observational studies highlighting risk factors for adverse outcomes in early COVID-19 cohorts and for other respiratory illnesses such as bacterial pneumonia and influenza. Researchers have developed these composite scores by assigning differential weight to each variable and then evaluating the clinical sensitivity and specificity of candidate models at different thresholds for clinical deterioration. Scores favouring variables derived from the wisdom of frontline clinicians may be more tractable in clinical settings but may lack the discriminative power offered by data-driven scores based on statistical analysis of routinely collected patient-level data. Several groups have sought to balance these tensions by asking panels of clinicians to review the relevance of candidate variables identified by statistical analyses. The trade-off between each model’s sensitivity and specificity can be represented by receiver operator characteristics (ROCs), which can be displayed graphically. By quantifying the ‘area under the ROC curve’ (AUROC) for new and existing models, it is possible to compare their performance. For existing and novel scores evaluated in COVID-19 cohorts, this could mean discrimination between stable and deteriorating hospitalised patients—where deterioration is defined by the subsequent need for IMV or ICU level care—or patients at high or low risk of mortality at first presentation to the ED. AUROC values always lie between 0 and 1; a value of 0.5 suggests that a model’s discrimination is no better than chance. We would consider an AUROC value over 0.75 to represent good clinical discrimination.20 As outcomes such as ICU admission and mortality are relatively rare events, models derived from small populations are at risk of ‘overfitting’; providing perfect results under study conditions but performing poorly in the real world. Some prognostic scores have combined the risk of SARS-CoV-2 exposure with the risk of severe COVID-19, despite differences in their respective risk factors. These risk prediction tools become less useful as exposures deviate from those seen in study conditions. This is particularly relevant to the issue of ethnic group differences in hospitalisation and mortality from COVID-19 in the UK and USA, which likely reflect differences in exposure to SARS-CoV-2 and confounding factors such as deprivation rather than any genetic differences in underlying risk profiles.21 Furthermore, most novel prognostic and EWSs for COVID-19 have been developed without prospective external validation in large and diverse patient cohorts. Unsurprisingly, a systematic review of prognostic scores for COVID-19 suggests that most novel scores are poorly reported and likely overestimate their true predictive performance.22 This is supported by a recent single-centre external validation study, which found that NEWS2 score was a better predictor of clinical deterioration at 24 hours than 22 novel prognostic scores in a cohort of 411 hospitalised adults with COVID-19, with an AUROC of 0.76.23 The sole high-quality novel scores with similar performance to NEWS2 after external validation are the Coronavirus Clinical Characterisation Consortium (4C) mortality (AUROC 0.78) and deterioration scores. Derived from multiethnic cohorts of over 30 000 hospitalised patients, these scores show real promise and have been widely adopted in the UK and beyond. The 4C mortality score combines patient age; sex at birth; number of comorbidities; respiratory rate, peripheral oxygen saturations and Glasgow Coma Scale at admission; and serum urea and C reactive protein concentrations to provide an estimate of untreated in-hospital mortality.24 Patients receive an aggregate score out of 21, with age alone providing up to 8 points. By providing an early assessment of prognosis at the front door, the 4C score might be used to guide treatment decisions, triage and clinical disposition. However, it is important to note that it predicts mortality rather than the need for NIV, IMV or ICU admission. As such, it may be most useful at its extremes; giving clinicians confidence to discharge patients with low mortality scores or prompt early conversations around treatment escalation with older patients requiring oxygen. The 4C deterioration score incorporates 11 variables and defines clinical deterioration more broadly, to encompass death, ICU admission and IMV.25 It can be used at first presentation to ED for community-acquired COVID-19 or immediately after identification of nosocomial disease. This score may help to optimise resource allocation—for example, by prompting early transfer of high-risk patients to higher acuity settings—and inform discussions with patients and families to give them time to prepare for expected deterioration. Future studies should assess reattendance rates and ICU admissions among patients discharged from ED with low 4C mortality and deterioration scores. An important drawback of both scores is that their use may be impractical in low and middle-income countries (LMICs). A recent postmortem surveillance study suggests that COVID-19 rates may have been significantly under-reported in Africa due to poor access to testing.26 The 4C scores are only useful after a diagnosis of COVID-19 is confirmed. However, with restricted access to SARS-CoV-2 antigen tests in the community and hospital settings, diagnosis is often made on clinical grounds alone. It can be difficult to distinguish COVID-19 from decompensated heart failure and bacterial pneumonia; this confers a risk of misdiagnosis and inappropriate treatment and management based on irrelevant prognostic scores. Restricted access to ancillary diagnostic facilities may make it challenging to identify early signs of deterioration or determine prognosis in COVID-19 even where it is possible to establish a diagnosis. In rural LMIC settings, poor access to blood tests and X-ray facilities will make it impossible to calculate the 4C scores. This serves as an urgent reminder of the importance of health systems strengthening in remote LMIC settings, but even with sustained investment and political will it will take years to improve diagnostic capabilities and train local staff. As such, triage tools based on vital signs alone may be more practical and reproducible in these settings. The utility of routinely used EWSs already validated in LMICs—such as the universal vital assessment score developed in sub-Saharan Africa27—should be assessed in COVID-19 cohorts alongside external validation of novel models like the PRIEST score developed in high-income settings.28 Simpler univariate scoring systems may also be effective. Among 411 adults admitted to a UK urban teaching hospital with COVID-19, admission oxygen saturation on room air alone was a strong predictor of deterioration and mortality.23 Healthcare workers and technicians could be rapidly trained to use pulse oximeters and flag patients with hypoxia to medical staff; this would also support judicious use of precious oxygen therapy.29 Unfortunately, oximeters remain scarce in countries such as Ethiopia,30 and their mass distribution in LMICs should be a priority as the pandemic evolves. Researchers must reassess novel early warning and prognostic scores in light of growing population immunity to prevailing SARS-CoV-2 strains through prior infection or vaccination, and the emergence of new variants associated with higher mortality.31 Most prognostic scores for COVID-19 have a short time horizon; they use vital signs and other prognostic markers measured at an index ED attendance or inpatient admission to predict short-term outcomes such as in-hospital mortality and discharge from hospital. However, with a recent retrospective cohort study demonstrating high rates of multiorgan dysfunction and all-cause mortality in COVID-19 survivors at 140 days after hospital discharge,32 we need to develop models capable of predicting long-term survival and adverse consequences. Cox regression analyses, which, unlike standard ROC curve analyses, account for the time taken for an adverse event to occur,33 would be well suited to the development of these models. To date, most researchers have taken a crude approach to developing COVID-19 scoring systems, using data from large populations of hospitalised adults assumed to be homogeneous. While evidence is mixed,34 some studies support the existence of distinct disease phenotypes, notably a hyperinflammatory subtype associated with higher risks of next-day escalation to higher level respiratory care and higher rates of ICU admission and mortality.35 We may see the emergence of novel scores for specific COVID-19 phenotypes and must balance the tension between any additional discriminative benefits they offer and the extra cognitive load they place on overstretched healthcare professionals. In high-income settings, technology may help to ease this cognitive load and identify high-risk patients across the hospital as close to real time as possible, to aid resource allocation. Future studies should assess whether integration of scores into electronic health records reduces unwarranted variation in treatment escalation and disease outcomes. Scores could be calculated automatically with electronic alerts notifying clinicians of risk and prompting guideline-based clinical management. This could be used to support safe discharge of low-risk patients from the ED and gold-standard prescribing of remdesivir, dexamethasone and tocilizumab at different points in the disease course. The introduction of similar electronic alerts designed to improve the recognition and management of sepsis at a multisite London hospital Trust has previously been shown to reduce mortality.5 Future studies which describe the development and validation of novel prognostic scores for COVID-19 must be transparent about their intended purpose. It is often unclear if a score is designed for routine clinical use; to inform risk stratification in interventional studies or to separate different disease phenotypes in observational studies. Prospective external validation may confirm that a novel score reliably discriminates between stable and deteriorating patients, but if the score is difficult to use or understand, it will not be widely adopted. In the UK, one of the key characteristics of the NEWS2 score is that it provides a universal ‘language for sickness’ which is widely understood by healthcare professionals of different stripes and seniority. Close collaboration between clinicians and statisticians at all stages of the research process should aid the development of robust scores which are clinically relevant, easy to use and align with workflow. Risk prediction tools such as QCOVID have also been developed for patients in the community, to identify those at high risk of acquiring infection and poor outcomes and inform shielding guidelines.36 While they may help clinicians and public health agencies to implement targeted risk mitigation measures, they cannot discriminate between patients who can be managed safely in the community and those who require hospital care after acquiring COVID-19. The prevalidation RECAP-V0 is a promising tool which could help to identify patients in a community setting with suspected or confirmed COVID-19 who require further evaluation in secondary care settings.37 Future work must seek to determine whether this and similar scores can support more integrated care across whole healthcare systems. For example, early admission of high-risk patients identified in the community may help to avoid spikes of critically ill patients presenting to ED in extremis and enable more equitable distribution of patients across wider hospital networks. This is particularly important in LMICs, where access to advanced respiratory support and critical care is limited. EWSs can support timely recognition of clinical deterioration and escalation to critical care or palliation. There are widespread concerns that existing scores such as NEWS2 may fail to identify the deteriorating patient with COVID-19 as they place a premium on cardiovascular instability rather than respiratory dysfunction. Several research groups have used advanced statistical techniques to develop novel early warning and prognostic scores for patients hospitalised with COVID-19. While many of these scores are at high risk of bias, the 4C mortality and deterioration scores have been externally validated in high-income settings and offer useful insights which can inform clinical care. These scores might be used to optimise resource allocation, support discussions around treatment escalation and inform protocols for safe discharge. Unfortunately, limited access to virological testing and laboratory and imaging facilities may blunt their utility in LMICs, where physiological scores may be more practical. Future work should focus on predicting long-term outcomes in COVID-19, improving user experience and identifying the optimum balance between the extra discrimination afforded by novel scores and their ease of use in everyday clinical practice. Not required.
+ER  -
+TY  - CPAPER
+TI  - Predicting the Need for Pediatric Intensive Care Unit (PICU) Transfer for Newly Hospitalized Children with Machine Learning.
+PY  - 2013
+T2  - AMIA
+DA  - 2013-01-01
+AU  - Zhai, Haijun
+AU  - Brady, Patrick
+AU  - Li, Qi
+AU  - Lingren, Todd
+AU  - Ni, Yizhao
+AU  - Wheeler, Derek
+AU  - Solti, Imre
+LA  - en
+KW  - risk prediction
+KW  - machine learning
+KW  - pediatric intensive care
+KW  - hospital readmission
+ER  -
+TY  - JOUR
+TI  - AI-Enabled Predictive Pediatric Nursing: Impact of a Nurse-Led Digital Early Warning Program on Early Recognition of Clinical Deterioration, Caregiver Competence, and Patient Safety among Hospitalized Children
+PY  - 2026
+PB  - Egypts Presidential Specialized Council for Education and Scientific Research
+SN  - 1687-9546
+T2  - Egyptian Journal of Health Care
+DO  - 10.21608/ejhc.2026.527652
+UR  - https://doi.org/10.21608/ejhc.2026.527652
+DA  - 2026-06-01
+AU  - Hashem, Sahar
+AU  - abdelkhalik, Marwa
+AU  - Mahmoud, Rowida
+AU  - Akl, Doaa
+LA  - en
+KW  - early warning systems
+KW  - artificial intelligence
+KW  - nurse-led intervention
+KW  - hospitalized children
+KW  - patient safety
+KW  - clinical deterioration recognition
+KW  - caregiver competence
+KW  - clinical decision support
+KW  - nursing judgment
+KW  - caregiver education
+KW  - adverse events
+KW  - Egypt
+KW  - Sohag
+VL  - 17
+IS  - 2
+SP  - 1264
+EP  - 1292
+AB  - Background: Clinical deterioration among hospitalized children could occur rapidly and mightinitially manifest as subtle changes in vital signs and clinical status. Delayed recognition of thesechanges could result in delayed intervention, emergency escalation, unplanned Pediatric Intensive CareUnit (PICU) admission, and compromised patient safety. Artificial intelligence (AI)-enabled predictivetechnologies provided an emerging opportunity to support pediatric nurses by integrating multipleclinical parameters and generating early risk alerts. However, the effectiveness of combining AI-supported prediction with nurse-led clinical surveillance and caregiver education required furtherinvestigation. Aim: This study aimed to evaluate the impact of a nurse-led AI-enabled digital earlywarning program on early recognition of clinical deterioration, caregiver competence, and patientsafety among hospitalized children. Methods: A quasi-experimental one-group pretest–posttest designwas used among 100 hospitalized children and their primary caregivers using a consecutive purposivesampling technique and convenience sample of 50 nurses were recruited from the PediatricDepartment of Sohag University Hospitals, Egypt. Data were collected using four tools: Tool I: Childand Caregiver Sociodemographic and child clinical data sheet; Tool II: AI-Enabled Pediatric EarlyWarning and Clinical Deterioration Assessment Tool; Tool III: Nurses’ Clinical DeteriorationRecognition and AI-Alert Response Checklist; and Tool IV: Caregiver Competence Scale regardingRecognition and Response to Pediatric Warning Signs. Patient-safety outcomes included delayedrecognition of deterioration, emergency escalation, unplanned PICU transfer, rapid response activation,and selected adverse events. Assessments were conducted before and after implementation of theprogram. Results: The implementation of the nurse-led AI-enabled digital early warning programresulted in a significant improvement in nurses’ early recognition of clinical deterioration andadherence to appropriate alert-response and escalation procedures. Caregivers demonstratedsignificantly higher levels of knowledge and competence in recognizing pediatric warning signs andseeking timely assistance. The program was also associated with improved patient-safety outcomes,including earlier recognition and escalation of deteriorating children and fewer delays in initiatingappropriate clinical management. Conclusion: The nurse-led AI-enabled digital early warning programstrengthened pediatric nursing surveillance and patient safety by integrating AI-based predictive alertswith structured clinical assessment, professional nursing judgment, and caregiver education. Thefindings indicated that AI could function effectively as a clinical decision-support mechanism thatfacilitated earlier recognition of deterioration and more timely escalation of care among hospitalizedchildren. Recommendations: Pediatric healthcare institutions should integrate validated AI-supportedearly warning systems with standardized nursing escalation pathways, continuous nursing education,caregiver training, and systematic monitoring of patient-safety outcomes.
+ER  -
+TY  - THES
+TI  - Early warning of patient deterioration in the inpatient setting
+PY  - 2013
+PB  - Massachusetts Institute of Technology
+T2  - DSpace@MIT (Massachusetts Institute of Technology)
+DA  - 2013-01-01
+AU  - Ciccarelli, Gregory
+C1  - Massachusetts Institute of Technology
+LA  - en
+KW  - clinical deterioration
+KW  - early warning scores
+KW  - hospitalized children
+KW  - bedside monitoring
+KW  - vital signs
+KW  - continuous physiological monitoring
+KW  - machine learning prediction
+KW  - clinical decision support
+AB  - Early signs of patient deterioration have been documented in the medical literature. Recognition of such signs offers the possibility of treatment with sufficient lead time to prevent irreversible organ damage and death. Pediatric hospitals currently utilize simple, human evaluated rubrics called early warning scores to detect early signs of patient deterioration. These scores comprise subjective (patient behavior, clinician's impression) and objective (vital signs) components to assess patient health and are computed intermittently by the nursing staff. At Boston Children's Hospital (BCH), early warning scores are evaluated at least every four hours for each patient. Many hospitals monitor inpatients continuously to alert caregivers to changes in physiological status. At BCH, each hospital bed is equipped with a bedside monitor that continuously collects and archives vital sign data, such as heart rate, respiration rate, and arterial oxygen saturation. Continuous access to these physiological variables allows for the definition of a continuously evaluated early warning score on a reduced rubric. This thesis quantitatively assesses the performance of BCH's current Children's Hospital Early Warning Score (CHEWS). We also apply several standard machine learning approaches to investigate the utility of automatically collected bedside monitoring trend data for prediction of patient deterioration. Our results suggest that CHEWS offers at least a 6-hour warning with sensitivity 0.78 and specificity 0.90 but only with a prohibitively large uncertainty (48 hours) surrounding the time of transfer. Performance using only standard bedside trend data is no better than chance; improvement may require exploiting additional intra-beat features of monitored waveforms. The full CHEWS appears to capture significant clinical features that are not present in the monitoring data used in this study.
+ER  -
+TY  - JOUR
+TI  - Artificial Intelligence in Pediatric Healthcare - Part III: AI in Pediatric Inpatient and Critical Care
+PY  - 2026
+SN  - 2349-6118
+T2  - Indian Journal of Child Health
+DO  - 10.32677/ijch.v13i8.8442
+UR  - https://doi.org/10.32677/ijch.v13i8.8442
+DA  - 2026-09-02
+AU  - Agrawal, Amit
+C1  - Associate Professor, Department of Pediatrics , Gandhi Medical College , Bhopal , India.,
+AU  - Agrawal, Rashmi
+C1  - Consultant Gynecologist , Devmata Hospital , Bhopal , MP , India
+LA  - en
+KW  - pediatric intensive care
+KW  - neonatal intensive care
+KW  - pediatric emergency care
+KW  - emergency department triage
+KW  - sepsis detection
+KW  - clinical deterioration prediction
+KW  - physiological monitoring
+KW  - ventilator management
+KW  - pediatric radiology
+KW  - risk stratification
+KW  - treatment response prediction
+KW  - algorithmic bias
+KW  - model interpretability
+KW  - external validation
+KW  - clinical workflow integration
+KW  - clinical decision support
+VL  - 13
+IS  - 8
+SP  - 106
+EP  - 114
+AB  - Artificial intelligence (AI) is increasingly integrated into pediatric healthcare, supported by the expansion of electronic health records, continuous physiological monitoring, digital imaging, and computational methods capable of analyzing complex, time-dependent clinical data. This article is the third in a four-part series examining the evolving role of AI in pediatric medicine. The first article introduced the fundamental concepts, methodologies, data sources, and model development processes underlying AI in medicine, while the second reviewed its applications in ambulatory and preventive pediatrics. Building on these foundations, the present review examines AI applications in hospital-based pediatric care, with emphasis on pediatric emergency medicine, pediatric and neonatal intensive care, diagnostic imaging, pediatric subspecialties, and hospital workflow optimization. Current evidence indicates that machine learning and deep learning approaches may support emergency triage, early sepsis detection, prediction of clinical deterioration, physiological monitoring, ventilator management, diagnostic assessment, risk stratification, and treatment-response prediction. AI-based systems have also demonstrated potential applications in pediatric radiology, cardiology, oncology, and neurology. However, despite substantial technological progress, translation into routine clinical practice remains limited. Major challenges include small, heterogeneous pediatric datasets; age-dependent physiological variation; inadequate external validation; limited model interpretability; algorithmic bias; false-positive alerts; and difficulty integrating AI tools into established clinical workflows. Overall, AI has the potential to augment clinical decision-making and support the timely identification and management of critically ill children. However, prospective validation, external evaluation, transparency, and demonstration of clinically meaningful benefit are essential before widespread implementation.
+ER  -
+TY  - JOUR
+TI  - Predicting Unplanned Transfers to the Intensive Care Unit: A Machine Learning Approach Leveraging Diverse Clinical Elements
+PY  - 2017
+PB  - JMIR Publications
+SN  - 2291-9694
+T2  - JMIR Medical Informatics
+DO  - 10.2196/medinform.8680
+UR  - https://doi.org/10.2196/medinform.8680
+DA  - 2017-11-22
+AU  - Wellner, Ben
+C1  - The MITRE Corporation, Bedford, MA, United States
+AU  - Grand, Joan
+C1  - The MITRE Corporation, Bedford, MA, United States
+AU  - Canzone, Elizabeth
+C1  - The MITRE Corporation, Bedford, MA, United States
+AU  - Coarr, Matt
+C1  - The MITRE Corporation, Bedford, MA, United States
+AU  - Brady, Patrick
+C1  - Cincinnati Children's Hospital, Cincinnati, OH, United States
+AU  - Simmons, Jeffrey
+C1  - Cincinnati Children's Hospital, Cincinnati, OH, United States
+AU  - Kirkendall, Eric
+C1  - Cincinnati Children's Hospital, Cincinnati, OH, United States
+AU  - Dean, Nathan
+C1  - Children's National Health System, Washington, DC, United States
+AU  - Kleinman, Monica
+C1  - Boston Children's Hospital, Boston, MA, United States
+AU  - Sylvester, Peter
+C1  - The MITRE Corporation, Bedford, MA, United States
+LA  - en
+KW  - unplanned ICU transfer
+KW  - early warning scores
+KW  - electronic health record data
+KW  - clinical prediction model
+KW  - logistic regression
+KW  - artificial neural networks
+KW  - prediction horizon
+KW  - nursing assessment
+KW  - vital signs
+KW  - laboratory findings
+VL  - 5
+IS  - 4
+SP  - e45
+EP  - e45
+AB  - BACKGROUND: Early warning scores aid in the detection of pediatric clinical deteriorations but include limited data inputs, rarely include data trends over time, and have limited validation. OBJECTIVE: Machine learning methods that make use of large numbers of predictor variables are now commonplace. This work examines how different types of predictor variables derived from the electronic health record affect the performance of predicting unplanned transfers to the intensive care unit (ICU) at three large children's hospitals. METHODS: We trained separate models with data from three different institutions from 2011 through 2013 and evaluated models with 2014 data. Cases consisted of patients who transferred from the floor to the ICU and met one or more of 5 different priori defined criteria for suspected unplanned transfers. Controls were patients who were never transferred to the ICU. Predictor variables for the models were derived from vitals, labs, acuity scores, and nursing assessments. Classification models consisted of L1 and L2 regularized logistic regression and neural network models. We evaluated model performance over prediction horizons ranging from 1 to 16 hours. RESULTS: Across the three institutions, the c-statistic values for our best models were 0.892 (95% CI 0.875-0.904), 0.902 (95% CI 0.880-0.923), and 0.899 (95% CI 0.879-0.919) for the task of identifying unplanned ICU transfer 6 hours before its occurrence and achieved 0.871 (95% CI 0.855-0.888), 0.872 (95% CI 0.850-0.895), and 0.850 (95% CI 0.825-0.875) for a prediction horizon of 16 hours. For our first model at 80% sensitivity, this resulted in a specificity of 80.5% (95% CI 77.4-83.7) and a positive predictive value of 5.2% (95% CI 4.5-6.2). CONCLUSIONS: Feature-rich models with many predictor variables allow for patient deterioration to be predicted accurately, even up to 16 hours in advance.
+ER  -
+TY  - JOUR
+TI  - Machine Learning-Based Predictive Model for Fever and Adverse Clinical Events in Hospitalized Pediatric Burn Patients
+PY  - 2026
+PB  - Oxford University Press
+SN  - 1559-047X
+T2  - Journal of Burn Care & Research
+DO  - 10.1093/jbcr/irag074
+UR  - https://doi.org/10.1093/jbcr/irag074
+DA  - 2026-05-08
+AU  - Har‐Shai, Lior
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Gershov, Sapir
+C1  - Technion Autonomous Systems Program, Technion - Israel Institute of Technology , Haifa 3200003 ,
+AU  - Lagziel, Tomer
+C1  - Department of Surgery, Icahn School of Medicine at Mount Sinai , New York, NY 10029, United States
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Manasseh, Noa
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Keller, Alon
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+AU  - Tzarfati, Garry
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+AU  - Hilewitz, Daniel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Ad‐El, Dean
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Kalish, Eyal
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+AU  - Olshinka, Asaf
+C1  - Division of Pediatric Plastic Surgery and Burns, Rabin Medical Center - Schneider Children's Hospital , Petach Tikva 4920235, Israel
+C1  - Gray Faculty of Medical & Health Sciences, Tel-Aviv University , Tel-Aviv 6997801, Israel
+LA  - en
+KW  - pediatric burns
+KW  - fever
+KW  - adverse clinical events
+KW  - risk stratification
+KW  - random forest
+KW  - prediction model
+KW  - systemic inflammation
+KW  - infectious complications
+KW  - surgical treatment
+KW  - head and neck burns
+KW  - feature importance
+KW  - hospitalized children
+VL  - 47
+IS  - 5
+SP  - 1467
+EP  - 1473
+ER  -
+TY  - JOUR
+TI  - Machine learning prediction of pediatric clinical deterioration: a systematic review
+PY  - 2026
+T2  - Bulgarian Portal for Open Science
+DA  - 2026-11-23
+AU  - Ergün, Kübra;
+C1  - Hamidiye Faculty of Nursing, University of Health Sciences, Istanbul, Türkiye
+AU  - Aktaş, Eda;
+C1  - Health Services Department, Istanbul Provincial Health Directorate, Istanbul, Türkiye
+LA  - en
+KW  - machine learning prediction models
+KW  - early warning scores
+KW  - cardiac arrest
+KW  - sepsis
+KW  - organ dysfunction
+KW  - invasive mechanical ventilation
+KW  - mortality prediction
+KW  - clinical implementation
+KW  - external validation
+KW  - alert burden
+KW  - hospitalized children
+SP  - 102
+EP  - 112
+AB  - Early identification of clinical deterioration is essential to prevent serious outcomes such as unplanned intensive care transfer, cardiopulmonary arrest, and escalation of organ support in hospitalized children. This systematic review evaluated the performance and clinical applicability of machine learning-based models for predicting pediatric clinical deterioration. PubMed/MEDLINE, CINAHL Ultimate, and IEEE Xplore were searched without a lower date restriction, with the search completed on 14 August 2026. Of 451 records identified, 38 duplicates were removed; 413 records were screened, 46 full-text reports were assessed, and 33 studies were included. Outcomes included unplanned intensive care transfer, cardiopulmonary arrest, sepsis/septic shock, organ dysfunction, need for invasive mechanical ventilation, and mortality. Reported AUROC values for the best-performing models ranged approximately from 0.73 to 0.99, and machine learning models generally showed higher discrimination than clinical scores in direct comparisons. Prediction horizons ranged from minutes to 60 hours. However, some studies reported low positive predictive values and substantial alert burden, while evidence from independent external validation and real-world implementation remained limited. Only two studies evaluated patient outcomes after clinical implementation; both used nonrandomized designs, limiting causal inference regarding clinical effectiveness. Machine learning shows promise for early prediction of pediatric deterioration, but routine implementation requires multicenter external validation, standardized reporting of calibration and alert burden, and evaluation of effects on patient outcomes and clinical workflows.
+ER  -
+TY  - JOUR
+TI  - Developing and evaluating a machine learning based algorithm to predict the need of pediatric intensive care unit transfer for newly hospitalized children
+PY  - 2014
+PB  - Elsevier BV
+SN  - 0300-9572
+T2  - Resuscitation
+DO  - 10.1016/j.resuscitation.2014.04.009
+UR  - https://doi.org/10.1016/j.resuscitation.2014.04.009
+DA  - 2014-05-09
+AU  - Zhai, Haijun
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Brady, Patrick
+C1  - Division of Hospital Medicine, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA; James M. Anderson Center for Health Systems Excellence, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+C1  - Division of Hospital Medicine, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+C1  - James M. Anderson Center for Health Systems Excellence, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Li, Qi
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Lingren, Todd
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Ni, Yizhao
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Wheeler, Derek
+C1  - Division of Critical Care Medicine, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+AU  - Solti, Imre
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA; James M. Anderson Center for Health Systems Excellence, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA. Electronic address: imre.solti@cchmc.org
+C1  - Division of Biomedical Informatics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+C1  - James M. Anderson Center for Health Systems Excellence, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA
+LA  - en
+KW  - early warning scores
+KW  - Pediatric Early Warning Score
+KW  - electronic health records
+KW  - clinical deterioration prediction
+KW  - machine learning prediction algorithms
+KW  - logistic regression
+KW  - sensitivity and specificity
+VL  - 85
+IS  - 8
+SP  - 1065
+EP  - 1071
+AB  - BACKGROUND: Early warning scores (EWS) are designed to identify early clinical deterioration by combining physiologic and/or laboratory measures to generate a quantified score. Current EWS leverage only a small fraction of Electronic Health Record (EHR) content. The planned widespread implementation of EHRs brings the promise of abundant data resources for prediction purposes. The three specific aims of our research are: (1) to develop an EHR-based automated algorithm to predict the need for Pediatric Intensive Care Unit (PICU) transfer in the first 24h of admission; (2) to evaluate the performance of the new algorithm on a held-out test data set; and (3) to compare the effectiveness of the new algorithm's with those of two published Pediatric Early Warning Scores (PEWS). METHODS: The cases were comprised of 526 encounters with 24-h Pediatric Intensive Care Unit (PICU) transfer. In addition to the cases, we randomly selected 6772 control encounters from 62516 inpatient admissions that were never transferred to the PICU. We used 29 variables in a logistic regression and compared our algorithm against two published PEWS on a held-out test data set. RESULTS: The logistic regression algorithm achieved 0.849 (95% CI 0.753-0.945) sensitivity, 0.859 (95% CI 0.850-0.868) specificity and 0.912 (95% CI 0.905-0.919) area under the curve (AUC) in the test set. Our algorithm's AUC was significantly higher, by 11.8 and 22.6% in the test set, than two published PEWS. CONCLUSION: The novel algorithm achieved higher sensitivity, specificity, and AUC than the two PEWS reported in the literature.
+ER  -
+TY  - JOUR
+TI  - Using Explainable Machine Learning Methods to Predict the Survivability Rate of Pediatric Respiratory Diseases
+PY  - 2024
+PB  - Institute of Electrical and Electronics Engineers
+SN  - 2169-3536
+T2  - IEEE Access
+DO  - 10.1109/access.2024.3516045
+UR  - https://doi.org/10.1109/access.2024.3516045
+DA  - 2024-01-01
+AU  - Kumar, Roshan
+C1  - Department of Information Technology, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Manipal, Karnataka, India
+C1  - Department of Information Technology, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Karnataka, India
+AU  - Srirama, V
+C1  - Department of Information Technology, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Manipal, Karnataka, India
+C1  - Department of Information Technology, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Karnataka, India
+AU  - Chadaga, Krishnaraj
+C1  - Department of Computer Science and Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India
+AU  - Muralikrishna, H
+C1  - Department of Electronics and Communication Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India
+AU  - Sampathila, Niranjana
+C1  - Department of Biomedical Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India
+AU  - Prabhu, Srikanth
+C1  - Department of Computer Science and Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India
+AU  - Chadaga, Rajagopala
+C1  - Department of Mechanical and Industrial Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India
+LA  - en
+KW  - pediatric respiratory disease
+KW  - explainable AI
+KW  - disease severity
+KW  - random forest
+KW  - SHAP
+KW  - lime
+KW  - ELI5
+KW  - feature selection
+KW  - intensive care unit admission
+VL  - 12
+SP  - 189515
+EP  - 189534
+AB  - The mortality rate due to chronic pediatric respiratory diseases is increasing every year and it is important to assess the severity of these diseases. As symptoms of several pediatric respiratory disorders are frequently identical, identification might be difficult due to the ongoing spread of respiratory diseases. Large datasets of clinical variables are analyzed by machine learning (ML) to find patterns and co-relations that human clinicians might not be able to predict immediately. As a result, pediatric respiratory disease severity can be detected more quickly and accurately. The KBest feature selection method is used initially to get the best fifteen features from the dataset. The random forest classifier performed well with the best accuracy of 96% compared to other classifiers. Shapley Additive Values (SHAP), Explain Like I’m 5 (ELI5), QLattice, and Local Interpretable Model-agnostic Explanations (LIME) are four Explainable Artificial Intelligence (XAI) techniques used to interpret model predictions. The most significant attributes were patient transfer to the intensive care unit, Kaliemia, Creatinine Blood Test, Cyanosis, and Natremia. The promising results suggest integrating ML into pediatric respiratory disease diagnosis for predictive accuracy and improved patient outcomes.
+ER  -
+TY  - JOUR
+TI  - Risk prediction of pediatric intensive care unit admission in children with respiratory syncytial virus infection using interpretable machine learning
+PY  - 2026
+PB  - Frontiers Media
+SN  - 2296-858X
+T2  - Frontiers in Medicine
+DO  - 10.3389/fmed.2026.1856930
+UR  - https://doi.org/10.3389/fmed.2026.1856930
+DA  - 2026-07-08
+AU  - Dong, Junyu
+C1  - PICU of Luoyang Maternal and Child Health Hospital, Luoyang, Henan, China
+AU  - Ni, Jingwen
+C1  - PICU of Luoyang Maternal and Child Health Hospital, Luoyang, Henan, China
+AU  - Zhao, Mengxin
+C1  - PICU of Luoyang Maternal and Child Health Hospital, Luoyang, Henan, China
+AU  - Du, Zhihui
+C1  - PICU of Luoyang Maternal and Child Health Hospital, Luoyang, Henan, China
+AU  - Fang, Kenan
+C1  - PICU of Luoyang Maternal and Child Health Hospital, Luoyang, Henan, China
+LA  - en
+KW  - respiratory syncytial virus
+KW  - pediatric intensive care unit admission
+KW  - acute lower respiratory tract infection
+KW  - model interpretability
+KW  - SHAP
+KW  - random forest
+KW  - serum ferritin
+KW  - interleukin-6
+KW  - preterm birth
+KW  - wheezing
+KW  - dyspnea
+KW  - IgG
+KW  - clinical decision support
+KW  - resource allocation
+KW  - hospitalized children
+KW  - risk prediction model
+VL  - 13
+SP  - 1856930
+EP  - 1856930
+AB  - Background: Respiratory syncytial virus (RSV) is a major cause of pediatric acute lower respiratory infection. Early prediction of pediatric intensive care unit (PICU) transfer may support clinical decision-making and resource allocation. We aimed to develop and temporally validate an interpretable machine learning model for predicting PICU admission in hospitalized children with RSV. Methods: We included children aged 29 days-18 years with laboratory-confirmed RSV at a single center (January 2023-April 2025). The prediction target was PICU admission within 48 h of hospital admission. Internal validation was performed using random split-sample (80% training / 20% internal test set) and 10-fold cross-validation during hyperparameter tuning. The development cohort (January 2023-March 2025; n = 1,606, 209 PICU admissions) was randomly split into training (80%, n = 1,285, 167 events) and internal test (20%, n = 321, 42 events) sets. A separate temporal external validation cohort (April 2025; n = 94, 12 events) from the same institution was used for temporal external validation. Ten machine learning algorithms were trained using day-one clinical and laboratory variables and evaluated by AUROC, average precision, classification metrics, calibration curves, and decision curve analysis. SHAP was used for interpretation. Results: Among 1,606 children, 209 required PICU admission. Final predictors included dyspnea, serum ferritin, wheezing, immunoglobulin G, interleukin-6, preterm birth, and personal history of wheezing. Random forest performed best among ten algorithms, with AUROC 0.94, average precision 0.87, accuracy 0.95, precision 0.86, recall 0.76, and F1 score 0.81 in the internal test set. In the temporal external validation cohort, the model achieved an AUROC of 0.92, average precision of 0.82, accuracy of 0.95, precision of 0.94, recall of 0.68, and F1 score of 0.79. Calibration plots, decision curve analysis, and SHAP analysis suggested acceptable calibration, potential clinical utility, and interpretability. Conclusion: We developed an interpretable machine learning model to predict PICU transfer in children with RSV. The random forest model performed well, but development estimates may remain optimistic without bootstrap-based optimism correction, and the small temporal external validation cohort limits precision. Further geographical, institutional, and healthcare-system validation is needed before clinical implementation.
+ER  -
+TY  - GEN
+TI  - Towards improved risk prediction of clinical deterioration in acutely ill children in LMICs
+PY  - 2024
+PB  - Amsterdam UMC
+T2  - Pure Amsterdam UMC
+DA  - 2024-01-01
+AU  - van den Brink, D.A.
+C1  - APH - Global Health
+C1  - APH - Societal Participation & Health
+C1  - Affiliatie UvA
+C1  - Amsterdam Gastroenterology Endocrinology Metabolism
+C1  - Doctoral School
+LA  - en
+KW  - clinical deterioration prediction
+KW  - child mortality
+KW  - acute illness in children
+KW  - low- and middle-income countries
+KW  - risk prediction model
+KW  - skin assessment
+KW  - skin changes
+KW  - severe malnutrition
+KW  - intestinal dysfunction
+KW  - metabolomics
+KW  - biomarkers
+KW  - personalized nutrition
+KW  - gut microbiota
+KW  - machine learning
+KW  - model validation
+KW  - stakeholder engagement
+KW  - implementation barriers
+AB  - Under-five mortality rates have declined globally, yet disparities persist, especially in Sub-Saharan Africa and Southern Asia. Key factors in low- and middle-income countries (LMICs) include malnutrition, acute illnesses, and limited healthcare access. Timely identification of children most at risk for clinical deterioration or mortality remains an important challenge. This thesis explores potential predictive tools, including dermatological assessment, risk prediction models, and fecal volatile organic compound (VOC) analysis. Skin changes were common but not specific to malnutrition. Risk prediction models, used across different hospital settings, including emergency departments, pediatric wards, and pediatric intensive care units were assessed, revealing limitations for use in LMICs. The thesis underscores the need for a multi-model validation approach, stakeholder engagement, and qualitative studies to overcome implementation barriers. Machine learning models can fairly accurately discriminate between mortality and survival in children with an acute illness or complicated severe malnutrition. Larger VOC studies with additional metabolomics could further our understanding of the intestinal dysfunction seen in these children and potentially identify biomarkers. Finally, precision nutrition highlights how personalized treatments based on individual needs and microbial data could improve outcomes in malnourished children. Conclusively, no single prediction model can be recommended for risk prediction in the LMIC setting; specific skin changes were not seen, and VOC analysis demonstrated moderate accuracy in predicting mortality and highlighted potential biomarkers that warrant further research.
+ER  -
+TY  - JOUR
+TI  - Evaluation of the Need for Intensive Care in Children With Pneumonia: Machine Learning Approach
+PY  - 2022
+PB  - JMIR Publications
+SN  - 2291-9694
+T2  - JMIR Medical Informatics
+DO  - 10.2196/28934
+UR  - https://doi.org/10.2196/28934
+DA  - 2022-01-27
+AU  - Liu, Yun‐Chung
+C1  - Department of Pediatrics, National Taiwan University Hospital, College of Medicine, National Taiwan University, Taipei City, Taiwan
+C1  - Graduate Institute of Biomedical Electronics and Bioinformatics, National Taiwan University, Taipei City, Taiwan
+AU  - Cheng, Hao‐Yuan
+C1  - Department of Pediatrics, National Taiwan University Hospital, College of Medicine, National Taiwan University, Taipei City, Taiwan
+C1  - Taiwan Centers for Disease Control, Taipei City, Taiwan
+AU  - Chang, Tu‐Hsuan
+C1  - Department of Pediatrics, Chi Mei Medical Center, Tainan City, Taiwan
+AU  - Ho, Te‐Wei
+C1  - Department of Surgery, College of Medicine, National Taiwan University, Taipei City, Taiwan
+AU  - Liu, Ting-Chi
+C1  - Department of Civil Engineering, National Taiwan University, Taipei City, Taiwan
+C1  - Institute of Applied Mechanics, National Taiwan University, Taipei City, Taiwan
+AU  - Yen, Ting‐Yu
+C1  - Department of Pediatrics, National Taiwan University Hospital, College of Medicine, National Taiwan University, Taipei City, Taiwan
+AU  - Chou, Chia‐Ching
+C1  - Institute of Applied Mechanics, National Taiwan University, Taipei City, Taiwan
+AU  - Chang, Luan‐Yin
+C1  - Department of Pediatrics, National Taiwan University Hospital, College of Medicine, National Taiwan University, Taipei City, Taiwan
+AU  - Lai, Feipei
+C1  - Department of Computer Science and Information Engineering, National Taiwan University, Taipei City, Taiwan
+C1  - Department of Electrical Engineering, National Taiwan University, Taipei City, Taiwan
+C1  - Graduate Institute of Biomedical Electronics and Bioinformatics, National Taiwan University, Taipei City, Taiwan
+LA  - en
+KW  - pediatric pneumonia
+KW  - intensive care unit admission
+KW  - ICU triage
+KW  - random forest
+KW  - clinical decision support
+KW  - feature importance
+KW  - clinical indicators
+KW  - underlying comorbidities
+KW  - vital signs
+KW  - oxygen saturation
+KW  - blood pressure
+KW  - pediatric hospitalization
+KW  - machine learning prediction models
+KW  - explainability
+KW  - Taiwan
+KW  - COVID-19 pandemic
+KW  - National Taiwan University Hospital
+VL  - 10
+IS  - 1
+SP  - e28934
+EP  - e28934
+AB  - BACKGROUND: Timely decision-making regarding intensive care unit (ICU) admission for children with pneumonia is crucial for a better prognosis. Despite attempts to establish a guideline or triage system for evaluating ICU care needs, no clinically applicable paradigm is available. OBJECTIVE: The aim of this study was to develop machine learning (ML) algorithms to predict ICU care needs for pediatric pneumonia patients within 24 hours of admission, evaluate their performance, and identify clinical indices for making decisions for pediatric pneumonia patients. METHODS: Pneumonia patients admitted to National Taiwan University Hospital from January 2010 to December 2019 aged under 18 years were enrolled. Their underlying diseases, clinical manifestations, and laboratory data at admission were collected. The outcome of interest was ICU transfer within 24 hours of hospitalization. We compared clinically relevant features between early ICU transfer patients and patients without ICU care. ML algorithms were developed to predict ICU admission. The performance of the algorithms was evaluated using sensitivity, specificity, area under the receiver operating characteristic curve (AUC), and average precision. The relative feature importance of the best-performing algorithm was compared with physician-rated feature importance for explainability. RESULTS: A total of 8464 pediatric hospitalizations due to pneumonia were recorded, and 1166 (1166/8464, 13.8%) hospitalized patients were transferred to the ICU within 24 hours. Early ICU transfer patients were younger (P<.001), had higher rates of underlying diseases (eg, cardiovascular, neuropsychological, and congenital anomaly/genetic disorders; P<.001), had abnormal laboratory data, had higher pulse rates (P<.001), had higher breath rates (P<.001), had lower oxygen saturation (P<.001), and had lower peak body temperature (P<.001) at admission than patients without ICU transfer. The random forest (RF) algorithm achieved the best performance (sensitivity 0.94, 95% CI 0.92-0.95; specificity 0.94, 95% CI 0.92-0.95; AUC 0.99, 95% CI 0.98-0.99; and average precision 0.93, 95% CI 0.90-0.96). The lowest systolic blood pressure and presence of cardiovascular and neuropsychological diseases ranked in the top 10 in both RF relative feature importance and clinician judgment. CONCLUSIONS: The ML approach could provide a clinically applicable triage algorithm and identify important clinical indices, such as age, underlying diseases, abnormal vital signs, and laboratory data for evaluating the need for intensive care in children with pneumonia.
+ER  -
+TY  - ABST
+TI  - Machine Learning-Based Predicting Model for Fever and Complications in Hospitalized Pediatric Burn Patients
+PY  - 2025
+PB  - Oxford University Press
+SN  - 1559-047X
+T2  - Journal of Burn Care & Research
+DO  - 10.1093/jbcr/iraf019.048
+UR  - https://doi.org/10.1093/jbcr/iraf019.048
+DA  - 2025-03-01
+AU  - Har‐Shai, Lior
+C1  - University of Texas Southwestern
+AU  - Gershov, Sapir
+C1  - Technion Institute of Technology
+AU  - Lagziel, Tomer
+C1  - Icahn School of Medicine at Mount Sinai
+AU  - Manasseh, Noa
+C1  - Tel-Aviv University, Faculty of Medicine
+AU  - Keller, Alon
+C1  - Department of Plastic Surgery and Burns, Rabin Medical Center
+AU  - Tzarfati, Garry
+C1  - Tel-Aviv University, Faculty of Medicine
+AU  - Hilewitz, Daniel
+C1  - Tel-Aviv University, Faculty of Medicine
+AU  - Ad‐El, Dean
+C1  - Department of Plastic Surgery and Burns, Rabin Medical Center
+AU  - Kalish, Eyal
+C1  - Department of Plastic Surgery and Burns, Rabin Medical Center
+AU  - Olshinka, Asaf
+C1  - Department of Plastic Surgery and Burns, Rabin Medical Center
+LA  - en
+KW  - pediatric burns
+KW  - fever
+KW  - burn complications
+KW  - predictive modeling
+KW  - random forest
+KW  - surgical treatment
+KW  - head and neck burns
+KW  - burn severity
+KW  - risk factors
+KW  - hospitalized children
+VL  - 46
+IS  - Supplement_1
+SP  - S39
+EP  - S39
+AB  - Introduction Pediatric burn patients face significant risks of fever and complications, impacting morbidity, mortality, and healthcare costs. Despite advancements in burn care, early identification and management of these risks remain challenging. This study aimed to develop and validate a Machine Learning (ML) based predictive model using Random Forest (RF) algorithms to forecast the likelihood of fever and related complications in hospitalized pediatric burn patients. Methods We conducted a retrospective analysis of pediatric burn patients admitted to a tertiary care center between 2012 and 2022. Data on patient demographics, burn severity, treatment interventions, and outcomes were extracted from medical records. RF models were trained and tested on this dataset to predict fever, necessity for pediatric intensive care unit (PICU) transfer, and surgical intervention requirements. Results The allocated data contains 595 subjects, with an average age of 4.27±4.46 years and a Percent Total Body Surface Area (%TBSA) of 5.49±4.93. The RF models demonstrated high accuracy in predicting fever (F:1=0.82±0.028), ICU transfers (F:1=0.88±0.090), and the need for surgical interventions (F:1=0.81±0.027). Receiver operating characteristic (ROC) curve, comparing the performance of the predictive models for PICU transfer, fever, and surgery, demonstrated area under the curve (AUC) values of 0.98, 0.97 and 0.95 respectively. The feature importance analysis concluded that subjects who are females, young, low body weight, and with head and neck burn injuries are more likely to develop fever, undergo surgery, and be transferred to the PICU. Conclusions Our Machine Learning-based predictive models show promise in identifying pediatric burn patients at increased risk for fever and complications, offering the potential for early intervention strategies. Future work will focus on prospective validation and integration into clinical workflows to enhance patient outcomes. Applicability of Research to Practice By enabling early detection, optimizing resource allocation, facilitating personalized care, and reducing healthcare costs, these models have the potential to significantly enhance the management and outcomes of pediatric burn patients. The next steps involve validating these models in real-world settings and integrating them seamlessly into clinical workflows to fully realize their potential in improving pediatric burn care. Funding for the Study N/A
+ER  -
+TY  - JOUR
+TI  - Artificial Intelligence in Pediatric Hospital Medicine: Foundations, Clinical Applications, and Emerging Case Uses
+PY  - 2026
+PB  - Slack Incorporated (United States)
+SN  - 0090-4481
+T2  - Pediatric Annals
+DO  - 10.3928/19382359-20260826-03
+UR  - https://doi.org/10.3928/19382359-20260826-03
+DA  - 2026-11-01
+AU  - Sahai, Shashi
+C1  - Corewell Health William Beaumont University Hospital, Department of Pediatrics, Oakland University William Beaumont School of Medicine, Royal Oak, Michigan;
+AU  - Ball, Allison
+C1  - Corewell Health William Beaumont University Hospital, Department of Pediatrics, Oakland University William Beaumont School of Medicine, Royal Oak, Michigan;
+AU  - Suresh, Srinivasan
+C1  - UPMC Children's Hospital of Pittsburgh
+C1  - University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania
+LA  - en
+KW  - artificial intelligence
+KW  - pediatric hospital medicine
+KW  - clinical decision support
+KW  - large language models
+KW  - electronic health records
+KW  - clinical documentation
+KW  - sepsis prediction
+KW  - clinical deterioration prediction
+KW  - precision pharmacotherapy
+KW  - rare disease diagnosis
+KW  - mental health interventions
+KW  - clinician workload
+KW  - algorithmic bias
+KW  - data privacy
+VL  - 55
+IS  - 11
+SP  - e450
+EP  - e455
+ER  -
+TY  - JOUR
+TI  - The Pediatric Data Science and Analytics Subgroup of the Pediatric Acute Lung Injury and Sepsis Investigators Network: Use of Supervised Machine Learning Applications in Pediatric Critical Care Medicine Research
+PY  - 2023
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000003425
+UR  - https://doi.org/10.1097/pcc.0000000000003425
+DA  - 2023-12-07
+AU  - Heneghan, Julia
+C1  - Division of Pediatric Critical Care, University of Minnesota Masonic Children’s Hospital, Minneapolis, MN
+AU  - Walker, Sarah
+C1  - Department of Pediatrics (Critical Care), Northwestern University Feinberg School of Medicine and Ann & Robert H. Lurie Children’s Hospital of Chicago, Chicago, IL
+AU  - Fawcett, Andrea
+C1  - Department of Clinical and Organizational Development, Ann & Robert H. Lurie Children’s Hospital of Chicago, Chicago, IL
+AU  - Bennett, Tellen
+C1  - Departments of Biomedical Informatics and Pediatrics (Critical Care Medicine), University of Colorado School of Medicine, Aurora, CO
+AU  - Dziorny, Adam
+C1  - Department of Pediatrics, University of Rochester, Rochester, NY
+AU  - Sanchez-Pinto, Lazaro
+C1  - Department of Pediatrics (Critical Care) and Preventive Medicine (Health & Biomedical Informatics), Northwestern University Feinberg School of Medicine and Ann & Robert H. Lurie Children’s Hospital of Chicago, Chicago, IL
+AU  - Farris, Reid
+C1  - Department of Pediatrics, University of Washington and Seattle Children’s Hospital, Seattle, WA
+AU  - Winter, Meredith
+C1  - Department of Anesthesiology Critical Care Medicine, Children’s Hospital Los Angeles and Keck School of Medicine, University of Southern California, Los Angeles, CA
+AU  - Badke, Colleen
+C1  - Department of Pediatrics (Critical Care), Northwestern University Feinberg School of Medicine and Ann & Robert H. Lurie Children’s Hospital of Chicago, Chicago, IL
+AU  - Martin, Blake
+C1  - Departments of Biomedical Informatics and Pediatrics (Critical Care Medicine), University of Colorado School of Medicine, Aurora, CO
+AU  - Brown, Stephanie
+C1  - Section of Pediatric Critical Care, Oklahoma Children’s Hospital and Department of Pediatrics, University of Oklahoma Health Sciences Center, Oklahoma City, OK
+AU  - McCrory, Michael
+C1  - Department of Anesthesiology, Wake Forest University School of Medicine, Winston Salem, NC
+AU  - Ness-Cochinwala, Manette
+C1  - Department of Pediatrics, Rutgers Robert Wood Johnson, New Brunswick, NJ
+AU  - Rogerson, Colin
+C1  - Division of Critical Care, Department of Pediatrics, Indiana University, Indianapolis, IN
+AU  - Baloğlu, Orkun
+C1  - Divisions of Pediatric Critical Care Medicine and Pediatric Cardiology, Cleveland Clinic Children’s Center for Artificial Intelligence (C4AI), Cleveland Clinic, Cleveland, OH
+AU  - Harwayne‐Gidansky, Ilana
+C1  - Department of Pediatrics, Bernard and Millie Duker Children’s Hospital, Albany, NY
+AU  - Hudkins, Matthew
+C1  - Division of Pediatric Critical Care, Department of Pediatrics, Oregon Health & Science University, Portland, OR
+AU  - Kamaleswaran, Rishikesan
+C1  - Department of Biomedical Engineering, Georgia Institute of Technology, Atlanta, GA
+C1  - Departments of Biomedical Informatics and Pediatrics, Emory University School of Medicine, Atlanta, GA
+AU  - Gangadharan, Sandeep
+C1  - Department of Pediatrics, Mount Sinai Icahn School of Medicine, New York, NY
+AU  - Tripathi, Sandeep
+C1  - Department of Pediatrics, University of Illinois College of Medicine at Peoria/OSF HealthCare, Children’s Hospital of Illinois, Peoria, IL
+AU  - Mendonça, Eneida
+C1  - Division of Biomedical Informatics, Department of Pediatrics, Cincinnati Children’s Hospital Medical Center and University of Cincinnati, Cincinnati, OH
+AU  - Markovitz, Barry
+C1  - Division of Pediatric Critical Care, Department of Pediatrics, University of Utah Spencer F Eccles School of Medicine, Intermountain Primary Children’s Hospital, Salt Lake City, UT
+AU  - Mayampurath, Anoop
+C1  - Department of Biostatistics & Medical Informatics, University of Wisconsin-Madison, Madison, WI
+AU  - Spaeder, Michael
+C1  - Department of Pediatrics, University of Virginia School of Medicine, Charlottesville, VA
+AU  - Network, on
+C1  - Research Electronic Data Capture at the University of Minnesota is supported by grant Number UL1TR002494 from the National Institutes of Health’s National Center for Advancing Translational Sciences
+C1  - The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health
+LA  - en
+KW  - supervised learning
+KW  - pediatric intensive care
+KW  - prediction model
+KW  - model validation
+KW  - external validation
+KW  - clinical implementation
+KW  - reporting quality
+KW  - sepsis prediction
+KW  - mortality prediction
+KW  - random forest
+KW  - logistic regression
+KW  - acute lung injury
+VL  - 25
+IS  - 4
+SP  - 364
+EP  - 374
+AB  - OBJECTIVE: Perform a scoping review of supervised machine learning in pediatric critical care to identify published applications, methodologies, and implementation frequency to inform best practices for the development, validation, and reporting of predictive models in pediatric critical care. DESIGN: Scoping review and expert opinion. SETTING: We queried CINAHL Plus with Full Text (EBSCO), Cochrane Library (Wiley), Embase (Elsevier), Ovid Medline, and PubMed for articles published between 2000 and 2022 related to machine learning concepts and pediatric critical illness. Articles were excluded if the majority of patients were adults or neonates, if unsupervised machine learning was the primary methodology, or if information related to the development, validation, and/or implementation of the model was not reported. Article selection and data extraction were performed using dual review in the Covidence tool, with discrepancies resolved by consensus. SUBJECTS: Articles reporting on the development, validation, or implementation of supervised machine learning models in the field of pediatric critical care medicine. INTERVENTIONS: None. MEASUREMENTS AND MAIN RESULTS: Of 5075 identified studies, 141 articles were included. Studies were primarily (57%) performed at a single site. The majority took place in the United States (70%). Most were retrospective observational cohort studies. More than three-quarters of the articles were published between 2018 and 2022. The most common algorithms included logistic regression and random forest. Predicted events were most commonly death, transfer to ICU, and sepsis. Only 14% of articles reported external validation, and only a single model was implemented at publication. Reporting of validation methods, performance assessments, and implementation varied widely. Follow-up with authors suggests that implementation remains uncommon after model publication. CONCLUSIONS: Publication of supervised machine learning models to address clinical challenges in pediatric critical care medicine has increased dramatically in the last 5 years. While these approaches have the potential to benefit children with critical illness, the literature demonstrates incomplete reporting, absence of external validation, and infrequent clinical implementation.
+ER  -
+TY  - JOUR
+TI  - Interpretable deep learning model for pediatric strangulated small bowel obstruction on CT: A multicenter study
+PY  - 2026
+PB  - Elsevier BV
+SN  - 0022-3468
+T2  - Journal of Pediatric Surgery
+DO  - 10.1016/j.jpedsurg.2026.163075
+UR  - https://doi.org/10.1016/j.jpedsurg.2026.163075
+DA  - 2026-03-11
+AU  - Chang, Na
+C1  - Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China
+AU  - Liu, Xin
+C1  - Department of Hepatobiliary and Oncology Surgery, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science & Technology, Wuhan, Hubei Province, People's Republic of China
+AU  - Liu, Peng
+C1  - Department of General Surgery, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China
+AU  - Gao, Hengfei
+C1  - College of Computer Science and Technology, Jilin University, Changchun, Jilin Province, People's Republic of China
+AU  - Lin, Na
+C1  - Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China
+AU  - Chen, Xujiao
+C1  - Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China
+AU  - Cui, Lingling
+C1  - Department of Radiology, The First Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China
+AU  - Jia, Huimin
+C1  - Department of Pediatric Surgery, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China. Electronic address: jiahuiminmm@163.com
+AU  - Yu, Bing
+C1  - Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning Province, People's Republic of China. Electronic address: yubing@sj-hospital.org
+LA  - en
+KW  - strangulated small bowel obstruction
+KW  - multiple instance learning
+KW  - explainable deep learning
+KW  - computed tomography
+KW  - clinical data integration
+KW  - SHAP
+KW  - ascites
+KW  - decision support
+KW  - risk stratification
+KW  - radiologist diagnostic performance
+VL  - 61
+IS  - 8
+SP  - 163075
+EP  - 163075
+ER  -
+TY  - CHAP
+TI  - MONITORING VITAL SIGNS IN THE 21ST CENTURY
+PY  - 2025
+PB  - Turkiye Klinikleri
+T2  - Turkiye Klinikleri eBooks
+DO  - 10.5336/978-625-395-809-1_p109
+UR  - https://doi.org/10.5336/978-625-395-809-1_p109
+DA  - 2025-01-01
+AU  - Sorgun, Omay
+AU  - Aksu, Şakir
+LA  - en
+KW  - vital signs monitoring
+KW  - emergency department
+KW  - early warning systems
+KW  - alarm thresholds
+KW  - clinical deterioration
+KW  - continuous monitoring
+KW  - wearable devices
+KW  - mobile health
+KW  - artificial intelligence
+KW  - predictive analytics
+KW  - triage
+KW  - fluid resuscitation
+KW  - hypotension
+KW  - hypertension
+KW  - hypoxemia
+KW  - nurse-physician communication
+SP  - 109
+EP  - 120
+ER  -
+TY  - JOUR
+TI  - The Deterioration Risk Index: Developing and Piloting a Machine Learning Algorithm to Reduce Pediatric Inpatient Deterioration
+PY  - 2023
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000003186
+UR  - https://doi.org/10.1097/pcc.0000000000003186
+DA  - 2023-02-02
+AU  - Rust, Laura
+C1  - Center for Clinical Excellence, Nationwide Children's Hospital, Columbus, OH
+C1  - Department of Pediatrics, The Ohio State University College of Medicine, Columbus, OH
+C1  - Division of Clinical Informatics, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Emergency Medicine, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Hospital Pediatrics, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Pediatric Critical Care, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Information Technology Research & Innovation, Nationwide Children's Hospital, Columbus, OH
+AU  - Gorham, Tyler
+C1  - Information Technology Research & Innovation, Nationwide Children’s Hospital, Columbus, OH
+AU  - Bambach, Sven
+C1  - Information Technology Research & Innovation, Nationwide Children’s Hospital, Columbus, OH
+AU  - Bode, Ryan
+C1  - Center for Clinical Excellence, Nationwide Children’s Hospital, Columbus, OH
+C1  - Department of Pediatrics, The Ohio State University College of Medicine, Columbus, OH
+C1  - Division of Hospital Pediatrics, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children’s Hospital, Columbus, OH
+AU  - Maa, Tensing
+C1  - Center for Clinical Excellence, Nationwide Children’s Hospital, Columbus, OH
+C1  - Department of Pediatrics, The Ohio State University College of Medicine, Columbus, OH
+C1  - Division of Pediatric Critical Care, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children’s Hospital, Columbus, OH
+AU  - Hoffman, Jeffrey
+C1  - Center for Clinical Excellence, Nationwide Children's Hospital, Columbus, OH
+C1  - Department of Pediatrics, The Ohio State University College of Medicine, Columbus, OH
+C1  - Division of Clinical Informatics, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Emergency Medicine, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Hospital Pediatrics, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Division of Pediatric Critical Care, Department of Pediatrics, The Ohio State University College of Medicine, Nationwide Children's Hospital, Columbus, OH
+C1  - Information Technology Research & Innovation, Nationwide Children's Hospital, Columbus, OH
+AU  - Rust, Steven
+C1  - Information Technology Research & Innovation, Nationwide Children’s Hospital, Columbus, OH
+LA  - en
+KW  - early warning systems
+KW  - machine learning risk prediction
+KW  - situational awareness
+KW  - cardiac patients
+KW  - pediatric oncology patients
+KW  - clinical deterioration detection
+KW  - model implementation
+KW  - early warning scores
+KW  - vital signs
+KW  - nursing assessment
+KW  - alarm reduction
+VL  - 24
+IS  - 4
+SP  - 322
+EP  - 333
+ER  -
+TY  - JOUR
+TI  - UTILITY OF LONGITUDINAL TRENDS FOR PREDICTING DETERIORATION IN HOSPITALIZED CHILDREN
+PY  - 2022
+PB  - Lippincott Williams & Wilkins
+SN  - 0090-3493
+T2  - Critical Care Medicine
+DO  - 10.1097/01.ccm.0000910268.73833.41
+UR  - https://doi.org/10.1097/01.ccm.0000910268.73833.41
+DA  - 2022-12-15
+AU  - Mayampurath, Anoop
+C1  - University of Wisconsin Madison
+AU  - Carey, Kyle
+C1  - University of Chicago
+AU  - Jani, Priti
+C1  - University of Chicago Comer Children’s Hospital
+AU  - Gilbert, Emily
+C1  - Loyola University Medical Center
+AU  - Edelson, Dana
+C1  - University of Chicago Medical Center
+AU  - Churpek, Matthew
+C1  - University of Wisconsin School of Medicine and Public Health, Madison, WI
+LA  - en
+KW  - clinical deterioration prediction
+KW  - fraction of inspired oxygen
+KW  - electronic health records
+VL  - 51
+IS  - 1
+SP  - 564
+EP  - 564
+ER  -
+TY  - JOUR
+TI  - BARRIERS to Early Detection of Deterioration in Hospitalized Infants Using Predictive Analytics
+PY  - 2021
+PB  - American Academy of Pediatrics
+SN  - 2154-1671
+T2  - Hospital Pediatrics
+DO  - 10.1542/hpeds.2020-004382
+UR  - https://doi.org/10.1542/hpeds.2020-004382
+DA  - 2021-09-01
+AU  - Sullivan, Brynne
+C1  - Division of Neonatology, Department of Pediatrics, School of Medicine
+AU  - Keim‐Malpass, Jessica
+C1  - Department of Acute and Specialty Care, School of Nursing, University of Virginia, Charlottesville, Virginia
+LA  - en
+KW  - early warning scores
+KW  - predictive analytics
+KW  - hospitalized infants
+KW  - neonatal sepsis
+KW  - early detection of deterioration
+KW  - implementation barriers
+KW  - clinical decision support
+KW  - artificial intelligence adoption
+KW  - digital health infrastructure
+KW  - learning health systems
+KW  - health information technology adoption
+VL  - 11
+IS  - 9
+SP  - e195
+EP  - e198
+ER  -
+TY  - JOUR
+TI  - USING LARGE LANGUAGE MODELS TO EXPLAIN ALERTS FROM A PEDIATRIC RISK STRATIFICATION MODEL
+PY  - 2026
+PB  - Lippincott Williams & Wilkins
+SN  - 0090-3493
+T2  - Critical Care Medicine
+DO  - 10.1097/01.ccm.0001186176.55584.d3
+UR  - https://doi.org/10.1097/01.ccm.0001186176.55584.d3
+DA  - 2026-03-03
+AU  - Mayampurath, Anoop
+C1  - University of Wisconsin - Madison
+AU  - Nycklemoe, Samuel
+C1  - University of Wisconsin-Madison
+AU  - Martin, Jennie
+C1  - University of Wisconsin-Madison
+AU  - Strutz, Sierra
+C1  - University of Wisconsin-Madison
+AU  - Caskey, John
+C1  - University of Wisconsin-Madison
+AU  - Carey, Kyle
+C1  - University of Chicago
+AU  - Croxford, Emma
+C1  - University of Wisconsin-Madison
+AU  - Jani, Priti
+C1  - Comer Children’s Hospital
+AU  - Munjal, Neil
+C1  - University of Wisconsin-Madison
+AU  - Dligach, Dmitriy
+C1  - Loyola University
+AU  - Churpek, Matthew
+C1  - University of Wisconsin School of Medicine and Public Health
+AU  - Afshar, Majid
+C1  - University of Wisconsin-Madison
+LA  - en
+KW  - large language models
+KW  - clinical deterioration detection
+KW  - clinical decision support
+KW  - pediatric intensive care
+KW  - Shapley value
+KW  - clinical risk prediction
+KW  - respiratory rate
+VL  - 54
+IS  - 3S
+ER  -
+TY  - JOUR
+TI  - Early laboratory-based differentiation of severe influenza pneumonia and influenza-associated encephalopathy in children using a multi-model, stability-aware machine-learning workflow: a single-center retrospective cohort study
+PY  - 2026
+PB  - BioMed Central
+SN  - 1471-2334
+T2  - BMC Infectious Diseases
+DO  - 10.1186/s12879-026-13371-x
+UR  - https://doi.org/10.1186/s12879-026-13371-x
+DA  - 2026-05-16
+AU  - YAN, Yuqing
+C1  - Guangzhou Medical University, Guangzhou, 511436, China
+AU  - Li, Xinyi
+C1  - Guangzhou Medical University, Guangzhou, 511436, China
+AU  - Li, Xiaoshan
+C1  - Guangzhou Medical University, Guangzhou, 511436, China
+AU  - Kuang, Lu
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China
+AU  - Guo, Min
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China
+AU  - Xu, Tiantian
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China
+AU  - Hua, Liang
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China
+AU  - Wang, Changbing
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China. changbing2001@163.com
+AU  - Zhu, Bing
+C1  - Center Laboratory, Guangzhou Women and Children's Medical Center, Guangzhou, 510120, China. zhubing0327@hotmail.com
+LA  - en
+KW  - influenza A virus
+KW  - influenza-associated encephalopathy
+KW  - acute necrotizing encephalopathy
+KW  - central nervous system involvement
+KW  - early prediction model
+KW  - elastic net logistic regression
+KW  - net clinical benefit
+KW  - decision curve analysis
+KW  - internal validation
+KW  - early triage
+KW  - mortality prediction
+KW  - risk stratification
+VL  - 26
+IS  - 1
+SP  - 1299
+AB  - BACKGROUND: Influenza-associated encephalopathy and acute necrotizing encephalopathy (ANE) are rare but devastating complications of pediatric influenza, and early differentiation from severe pneumonia without neurological involvement is challenging at admission. We aimed to develop and internally validate an early prediction model to distinguish severe influenza A pneumonia from influenza-associated central nervous system (CNS) involvement using routine admission laboratory tests. The intended clinical use is early triage: to prioritize neurological evaluation (e.g., EEG/neuroimaging when indicated), closer monitoring, and escalation of care for children predicted to be at higher risk of CNS involvement. METHODS: In this retrospective cohort at a tertiary pediatric center, consecutive children hospitalized with RT-PCR-confirmed influenza A from 1 January 2023 to 1 June 2025 were classified as mild pneumonia (Group 1), severe pneumonia without neurological involvement (Group 2), or CNS involvement (Group 3) using prespecified clinical, neurophysiological, and neuroimaging criteria. The primary prediction contrasted Group 2 versus Group 3 using routine laboratory tests obtained within 6 h of admission. Several machine-learning algorithms were trained and tuned using internal resampling and a held-out validation set. Bootstrap stability selection identified robust markers, and a parsimonious elastic-net logistic regression model was derived. We assessed discrimination, calibration, and clinical net benefit at prespecified risk thresholds (0.15, 0.25 and 0.35). RESULTS: Among 227 eligible children (median age 4.2 years), 95 (41.9%) had mild pneumonia, 74 (32.6%) severe pneumonia without neurological involvement, and 58 (25.6%) influenza-associated CNS involvement; mortality was 0%, 4.1%, and 22.4%, respectively. In the primary task of distinguishing Group 2 from Group 3 using admission laboratory tests, the ten prespecified algorithms achieved out-of-fold AUCs of 0.77-0.90, and simple probability averaging achieved an AUC of 0.91. Stability selection identified 11 robust biochemical markers; a parsimonious elastic-net logistic regression model restricted to eight markers achieved a validation AUC of 0.89 with good calibration (Brier score 0.12) and consistently positive net benefit on decision-curve analysis across prespecified risk thresholds (0.15, 0.25, and 0.35). CONCLUSIONS: In internal validation, an eight-marker model differentiated severe pneumonia without neurological involvement from influenza-associated CNS involvement with a validation AUC of 0.89 and good calibration. This stability-aware framework provides an implementable baseline for multicenter external validation and refinement, rather than a ready-to-use clinical tool.
+ER  -
+TY  - JOUR
+TI  - Technical Approaches to Predicting Acute Deterioration in Pediatric Inpatients: Protocol for a Scoping Review
+PY  - 2026
+PB  - JMIR Publications
+SN  - 1929-0748
+T2  - JMIR Research Protocols
+DO  - 10.2196/100097
+UR  - https://doi.org/10.2196/100097
+DA  - 2026-09-24
+AU  - Lau, Sophia
+C1  - Medical School, Faculty of Medical Sciences, University College London, London, England, United Kingdom
+AU  - Orgler, Sophie
+C1  - Medical School, Faculty of Medical Sciences, University College London, London, England, United Kingdom
+AU  - Ray, Samiran
+C1  - Paediatric Intensive Care Unit, Great Ormond Street Hospital, London, England, United Kingdom
+AU  - Brown, Alexander
+C1  - Institute of Child Health, University College London, 30 Guilford St, London, England, WC1N 1EH, United Kingdom, 44 7747020589
+C1  - Paediatric Intensive Care Unit, Great Ormond Street Hospital, London, England, United Kingdom
+LA  - en
+KW  - hospitalized children
+KW  - early warning systems
+KW  - machine learning
+KW  - physiological monitoring
+KW  - performance indicators
+VL  - 15
+SP  - e100097
+EP  - e100097
+AB  - Background: Early warning systems are widely used to detect acute clinical deterioration, which may be defined as a significant worsening in health over a few hours that may lead to adverse outcomes such as code blue activation, unplanned intensive care unit admission, or death. These systems rely on the regular measurement of physiological parameters, such as heart rate and blood pressure, which are converted into warning scores using deterioration prediction algorithms (DPAs). A range of DPAs are currently in use, most commonly simple track-and-trigger tools or summative scoring systems. More complex machine learning approaches have been proposed that may improve prediction accuracy. However, heterogeneity in outcome definitions and reported model performance metrics hinders the evidence synthesis needed to support the deployment of proposed models in clinical contexts. Objective: This scoping review aims to identify the range of DPAs developed for use in pediatric inpatient early warning systems, as well as operational definitions of deterioration and reported performance metrics. Methods: The review will follow the Joanna Briggs Institute methodology for scoping reviews and the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) reporting guidelines. The population of interest is hospitalized children. The concept under review is DPAs, defined as decision-support tools that use routinely monitored physiological parameters to alert clinicians to worsening clinical status. The context will be inpatient ward settings, excluding emergency departments, neonatal units, and intensive care environments. Studies will be identified from searches of the MEDLINE, Embase, HMIC, Scopus, Web of Science, Cochrane, and ACM DL databases. Studies will be screened by 2 independent reviewers against the inclusion and exclusion criteria. A broad range of study types, including prospective and retrospective analyses, will be eligible for inclusion. Data on the choice of algorithmic approach, definition of deterioration, and reported performance metrics will be collated and presented descriptively in tabular and narrative formats. Results: At the time of submission, the protocol has been registered and the search strategy finalized. A formal database search was carried out in May 2026. Screening and data extraction are expected to be completed by winter 2026, after which the findings will be published. Conclusions: This protocol describes the planned scoping review of DPAs for pediatric inpatient care. The completed review will summarize the types of algorithms evaluated, the outcomes used to define deterioration, and the performance metrics reported. These findings will support further evidence synthesis in this emerging field.
+ER  -
+TY  - JOUR
+TI  - Deimplementing Overnight Vital Sign Monitoring in Pediatrics: Progress, Pitfalls, and the Path Forward
+PY  - 2026
+PB  - American Academy of Pediatrics
+SN  - 2154-1671
+T2  - Hospital Pediatrics
+DO  - 10.1542/hpeds.2025-009126
+UR  - https://doi.org/10.1542/hpeds.2025-009126
+DA  - 2026-04-06
+AU  - Jones, Jessica
+C1  - 1Seattle Children’s Hospital, Seattle, Washington
+C1  - 2University of Washington School of Medicine, Seattle, Washington
+AU  - McDaniel, Lauren
+C1  - 1Seattle Children’s Hospital, Seattle, Washington
+C1  - 2University of Washington School of Medicine, Seattle, Washington
+LA  - en
+KW  - pediatric hospitalization
+KW  - de-implementation
+KW  - sleep promotion
+KW  - sleep duration
+KW  - actigraphy
+KW  - clinical deterioration
+KW  - monitoring frequency
+KW  - quality improvement
+KW  - medical-surgical units
+KW  - patient safety
+KW  - family well-being
+KW  - within-patient comparison
+VL  - 16
+IS  - 5
+SP  - e340
+EP  - e342
+AB  - Optimizing sleep during pediatric hospitalization is an important intervention to promote healing and patient and family well-being.1–4 Repeated overnight vital sign measurements are well-recognized sleep disruptors5–7 and have been targeted by recent quality improvement initiatives to improve sleep.7–12 Existing research demonstrates that reducing overnight vital sign monitoring is safe in specific populations, but it relies largely on proxy or subjective outcome measures, without directly measuring actual patient sleep quality or duration.7–12In this issue of Hospital Pediatrics, Bitterfeld et al13 report both subjective and objective improvements in sleep duration and quality after eliminating overnight vital sign monitoring for children hospitalized on medical-surgical units on hospital medicine teams. One key finding of this study is the overreporting of sleep duration and the underreporting of wake episodes on subjective measures compared with actigraphy, highlighting the importance of objective data. Another strength of the study is its novel design. The authors compared a group of patients receiving standard overnight vital sign monitoring with a group in which overnight vital sign monitoring was deferred, using a preintervention cohort as the control. Despite potential confounding related to seasonality and inherent interpatient variability, this design is novel in the pediatric sleep promotion literature and underused in pediatrics more broadly.14 Future studies could build on this work by using matched cohorts or by employing within-patient comparisons across sequential nights with and without overnight vital sign monitoring. Beyond its methodological contributions, this study’s results lay important groundwork for future quality improvement and deimplementation efforts. One notable finding is that deferring the 4 am vital sign check may be particularly beneficial. Patients in the intervention group were more likely to remain asleep at 7 am compared with controls, with no difference observed at midnight. Targeting the 4 am vital sign monitoring represents an especially attractive intervention for future work, as it may meaningfully improve sleep for patients and families without requiring prolonged intervals between assessments, an issue that often raises safety concerns and creates barriers to deimplementation.11,12Safety remains central to efforts to reduce overnight monitoring. In acutely ill or deteriorating patients, vital sign trends provide essential information that guides diagnosis and timely intervention. Hesitation around decreasing overnight vital sign monitoring largely reflects concern about missing early signs of clinical deterioration.15,16 The challenge then lies in determining how care teams can appropriately calibrate monitoring frequency with evolving patient acuity. The broad exclusion criteria used in this study (with approximately 80%-90% of patients excluded from eligibility) highlight the inherent difficulty of defining which patients are appropriate candidates for less frequent vital sign monitoring. Others have attempted to overcome this challenge by limiting work to specific patient populations, such as those admitted with failure to thrive or hyperbilirubinemia.10 Future studies could extend this approach to additional specific diagnoses. However, limiting improvement work to a relatively small population of patients will invariably have a limited scope of impact. The authors advocate for an individualized approach to decision-making, encouraging teams to participate in daily discussions of the necessity of overnight vital sign monitoring. This strategy supports collaborative and thoughtful decision-making but still misses systematic opportunities for deimplementation. Even the studies demonstrating success with rounding checklists still note difficulty in achieving consensus on which patients are safe for less frequent monitoring.11,12Emerging applications of artificial intelligence and machine learning represent a potential avenue for addressing this challenge.15,17 A high-performing prediction model could be integrated into a clinical decision support tool within the electronic medical record, prompting clinicians to modify vital sign monitoring frequency when appropriate.18 However, interpatient variability and low signal-to-noise ratios have the potential to hamper the effectiveness of predictive models, as evidenced by the mixed performance of early warning systems.19 Rather than focusing on predicting deterioration, future efforts might have more success by attempting to identify predictors of clinical stability. Although this study specifically targeted vital sign monitoring, the authors did measure the frequency of other overnight interventions, noting an average of 6 to 7 additional overnight care activities per patient. These care activities, which included toileting events, medication administration, intravenous flushes, lab draws, starting/stopping tube feedings, and other diagnostic procedures, should continue to serve as additional targets of future quality improvement work. Interestingly, despite improved sleep in the intervention group, there were no differences between the control and intervention groups in the number of overnight care activities. As the authors note, it is possible that improved sleep resulted in part from care clustering rather than deferral of vital sign monitoring alone. Efforts to decrease room entries and promote care clustering may therefore represent complementary strategies for improving sleep without compromising safety. If the average patient requires 6 care activities per night, do we have an opportunity for a less rigid monitoring strategy in which vitals are measured twice per night with other care activities as opposed to strictly every 4 hours? Alternatively, can similar information be obtained through visual assessments during other nursing cares without measuring vital signs? Improving sleep in the hospital setting continues to be an area ripe for improvement work. Adapting this study’s use of objective outcome measures and a control group will strengthen future quality improvement work, not just when evaluating the impact of reducing overnight vital sign monitoring, but also with projects aimed at adjusting timing of other overnight care activities. Vital sign monitoring frequency remains an important area of focus. The results of this study suggest that the 4 am vital sign check may be the most influential target. No study to date, including this one, has successfully and sustainably deimplemented vital sign monitoring across broad patient populations. We continue to apply a “one size fits all” model of care and, as a result, continue to overuse vital sign monitoring. Without a clearer consensus on which patients require monitoring—and at what frequency—widespread deimplementation will remain challenging. Opportunities for future scholarship in this area remain numerous.
+ER  -
+TY  - JOUR
+TI  - Clinical decision-making and artificial intelligence
+PY  - 2025
+PB  - Oxford University Press
+SN  - 1067-5027
+T2  - Journal of the American Medical Informatics Association
+DO  - 10.1093/jamia/ocaf131
+UR  - https://doi.org/10.1093/jamia/ocaf131
+DA  - 2025-08-19
+AU  - Henry, Suzanne
+C1  - School of Nursing, Department of Biomedical Informatics, Data Science Institute, Columbia University, New York, NY 10032, United States
+LA  - en
+KW  - explainable AI
+KW  - clinical decision-making
+KW  - electronic health records
+KW  - clinical reasoning
+KW  - clinician expertise
+KW  - explainability evaluation
+KW  - cTAKES
+VL  - 32
+IS  - 9
+SP  - 1395
+EP  - 1396
+AB  - In this editorial, I highlight 4 papers that address aspects of clinical decision-making and artificial intelligence (AI). Two papers focus on the explainability of the output of AI-based methods and its relationship to clinical decision-making.1,2 A systematic review examines how electronic health record (EHR) data are summarized, visualized, and aligned with clinical reasoning and decision-making tasks.3 The fourth paper compares the diagnostic performance of clinicians and an AI-based model in wound image assessment and examines the influence of dimensions of clinician expertise on performance.4 Lastly, I highlight a Perspective that explores the potential influence of federal government Executive Orders on research in biomedical and health informatics including that focused on clinical AI algorithms.5 Nycklemoe et al1 developed an explainer algorithm, the pediatric Calculated Assessment of Risk and Triage (pCART) Explainer, that uses clinician EHR documentation to generate text-based explanations for deterioration risk prediction alerts from the pCART risk prediction model. The pCART model produces a risk score and a graphical user interface enables visualization of pCART trends, along with a highlighted list of abnormal vital signs or laboratory results. For children at risk for deterioration, pCART Explainer augments these physiological variables by highlighting alert-relevant contextual information from clinician documentation (eg, rapid breathing, abdominal distension). The pCART Explainer pipeline includes: (1) clinical Text And Knowledge Extraction System (cTAKES) natural language processing engine to convert text to concept unique identifiers (CUIs); (2) Self-Alignment Pretraining for Biomedical Entity Representations (SapBERT) to represent the CUIs as embeddings; and (3) the Label-Aware Attention model to convert CUI embeddings to document embeddings. The study supported the face validity of text-based explanations, but formal evaluation is required to assess the influence on clinician decision-making behaviors. Bauer and Michalowski2 critically reviewed healthcare provider evaluation of explanations produced by explainable AI-based methods to support point-of-care, patient-specific, clinical decision-making within medical settings. Twenty-five studies of 2673 retrieved met inclusion criteria for the review. All studies included physicians as participants with others (i.e., nurses, pharmacists) in a few studies and the majority focused on imaging. Only 2 studies included a formal evaluation framework, and a broad variety of instruments were used for evaluation. Their synthesis of instruments across studies suggests a potential common measure of clinical explainability with 3 indicators: interpretability, fidelity, and clinical value. The authors suggest that “future research should aim to clarify and expand key concepts in healthcare provider evaluation, propose a comprehensive evaluation model positioned in current theoretical knowledge, and develop a valid instrument to support comparisons.” Fan et al3 conducted a systematic review that examines how EHR data are summarized, visualized, and aligned with clinical reasoning and decision-making tasks. Data extracted from 112 studies that met inclusion criteria included EHR data types, information summarization methods, visualization strategies, clinician characteristics, and evaluations. They found 2 primary visualization strategies: timeline-based presentations emphasizing temporal trends and longitudinal tracking, and snapshot-based approaches focusing on status overviews and rapid assessments. They organized extracted data into data-information-visualization (data-info-vis) flows with 3 representative flows emerging: (1) use of structured data to generate patterns for temporal visualizations, supporting tasks such as diagnosis and patient management; (2) abstraction of data into miniature charts, aiding situation-aware understanding and knowledge synthesis; and (3) application of high-level visual metaphors for complex and overarching tasks, such as achieving better care. The findings of the systematic review provide insights for developing visualization-based clinical decision-support tools. A substantial body of recent literature has compared AI-based models and clinician performance on a variety of tasks. Using a diagnostic task involving 30 chronic wound images with and without maceration, Kücking et al4 compared the performance of clinicians (n = 481) and an AI-based model (Convolutional Neural Network) and examined the influence of dimensions of clinician expertise on performance. There were no significant differences in performance. The authors examined predictors of performance using multiple measures of expertise (formal qualification, work experience, self-confidence, and wound focus) finding that only formal qualification and self-confidence significantly predicted clinician accuracy. The authors highlight the importance of defining clinician expertise in comparative studies. In a Perspective, Hochheiser and Visweswaran5 discuss the implications of executive orders (e.g., diversity, equity, and inclusion, sex, gender) issued by the U.S. federal government for biomedical informatics research. These include, but are not limited to, hindering research on critical topics such as bias and fairness in clinical AI and machine learning algorithms, narrowing the scope of questions addressed by informatics research, limiting the understanding of the effectiveness of informatics resources or who they benefit and obstructing efforts to enhance the diversity of perspectives within the field. The authors call upon the American Medical Informatics Association and the broader informatics community to support inclusive perspectives to advance research, health care, and health. Supporting clinical decision-making has consistently been a key focus of research in biomedical and health informatics. Although AI methods have advanced throughout decades, the papers highlighted in this editorial remind us of the continued importance of clinical decision-making as a key target to advance healthcare quality and equity. None declared. None declared. Not applicable.
+ER  -
+TY  - JOUR
+TI  - Clinical assessment of the criticality index – dynamic, a machine learning prediction model of future care needs in pediatric inpatients
+PY  - 2025
+PB  - Public Library of Science
+SN  - 1932-6203
+T2  - PLoS ONE
+DO  - 10.1371/journal.pone.0320586
+UR  - https://doi.org/10.1371/journal.pone.0320586
+DA  - 2025-04-30
+AU  - Patel, Anita
+C1  - Department of Pediatrics, Division of Critical Care Medicine, Children's National Health System, Washington, District of Columbia, United States of America
+C1  - George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, United States of America
+AU  - Olson, Taylor
+C1  - Department of Pediatrics, Division of Critical Care Medicine, Children's National Health System, Washington, District of Columbia, United States of America
+C1  - George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, United States of America
+AU  - Ray, Christopher
+C1  - Department of Pediatrics, Division of Critical Care Medicine, Children's Hospital of Richmond at the Virginia Commonwealth University, Richmond, Virginia, United States of America
+AU  - Trujillo-Rivera, Eduardo
+C1  - Children's National Research Institute, Children's National Hospital, Washington, District of Columbia, United States of America
+C1  - Department of Pediatrics, Division of Critical Care Medicine, Children's National Health System, Washington, District of Columbia, United States of America
+C1  - George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, United States of America
+AU  - Morizono, Hiroki
+C1  - Children's National Research Institute, Children's National Hospital, Washington, District of Columbia, United States of America
+C1  - Department of Genomics and Precision Medicine, George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, United States of America
+AU  - Pollack, Murray
+C1  - Department of Pediatrics, Division of Critical Care Medicine, Children's National Health System, Washington, District of Columbia, United States of America
+C1  - George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, United States of America
+LA  - en
+KW  - hospitalized children
+KW  - ICU admission prediction
+KW  - machine learning prediction models
+KW  - emergency department
+KW  - respiratory failure
+KW  - vital signs
+KW  - model validation
+VL  - 20
+IS  - 4
+SP  - e0320586
+EP  - e0320586
+AB  - OBJECTIVE: To assess patient characteristics and care factors that are associated with correct and incorrect predictions of future care locations (ICU vs. non-ICU) by the Criticality Index-Dynamic (CI-D), with the goal of enhancing the CI-D. DESIGN: Retrospective structured chart review. PARTICIPANTS: All pediatric inpatients admitted from January` 1st 2018 - February 29th 2020 through the emergency department. MAIN OUTCOME(S) AND MEASURE(S): Patient characteristics and care factors associated with correct (true positives, true negatives) and incorrect predictions (false positives, false negatives) of future care locations (ICU vs. non-ICU) by the CI-D were assessed. RESULTS: Of the 3,018, patients, 139 transitioned from non-ICU locations to ICU care; 482 were transferred from the ICU to non-ICU care locations, and 2,400 remained in non-ICU care locations. For the ICU Prediction group, the false negative patients were older, more frequently male, and had longer hospital and ICU lengths of stay compared to the true positive patients. The significant differences in the ICU Prediction group for false negative compared to the true positive patients included a less frequent: primary diagnosis of respiratory failure, use of high flow nasal canula, hourly cardio-respiratory vital signs prior to transfer to the ICU, and neurologic vital signs after transfer from the ICU. For the ICU Discharge prediction group, false positive patients were more frequently: younger, had a primary diagnosis of respiratory failure, more frequently received respiratory support after discharge from the ICU, and received less frequent neurological vital signs prior to transfer from the ICU. For the Non-transfer prediction category, demographics and clinical variables did not differ between the true negative and false positive prediction groups. CONCLUSION AND RELEVANCE: We conducted the first comprehensive analysis via structured chart reviews of patient characteristics and care factors that are associated with correct and incorrect predictions of future care locations by the machine learning algorithm, the CI-D, gaining insights into potential new predictor variables for inclusion in the model to improve future model iterations.
+ER  -
+TY  - JOUR
+TI  - An ensemble boosting model for predicting transfer to the pediatric intensive care unit
+PY  - 2018
+PB  - Elsevier BV
+SN  - 1386-5056
+T2  - International Journal of Medical Informatics
+DO  - 10.1016/j.ijmedinf.2018.01.001
+UR  - https://doi.org/10.1016/j.ijmedinf.2018.01.001
+DA  - 2018-01-09
+AU  - Rubin, Jonathan
+C1  - Philips Research North America, Cambridge, MA, United States. Electronic address: Jonathan.Rubin@philips.com
+C1  - Philips Research North America, Cambridge, MA, United States
+AU  - Potes, Cristhian
+C1  - Philips Research North America, Cambridge, MA, United States
+AU  - Xu-Wilson, Minnan
+C1  - Philips Research North America, Cambridge, MA, United States
+AU  - Dong, Junzi
+C1  - Philips Research North America, Cambridge, MA, United States
+AU  - Rahman, Asif
+C1  - Philips Research North America, Cambridge, MA, United States
+AU  - Nguyen, Hiep
+C1  - Cardon Children's Medical Center, Banner Health System, Mesa, AZ, United States
+AU  - Moromisato, David
+C1  - Cardon Children's Medical Center, Banner Health System, Mesa, AZ, United States
+LA  - en
+KW  - ensemble boosting
+KW  - adaptive boosting
+KW  - gradient boosting decision tree
+KW  - Pediatric Early Warning Score
+KW  - pediatric patients
+KW  - electronic health records
+KW  - clinical decision support
+VL  - 112
+SP  - 15
+EP  - 20
+ER  -
+TY  - JOUR
+TI  - Predicting the risk of colonization of the birth canal in postpartum women by opportunistic pathogens and assessing the health threat to their newborns using machine learning methods
+PY  - 2026
+PB  - Federal Scientific Center for Medical and Preventive Health Risk Management Technologies
+SN  - 2308-1155
+T2  - Health Risk Analysis
+DO  - 10.21668/health.risk/2026.3.15.eng
+UR  - https://doi.org/10.21668/health.risk/2026.3.15.eng
+DA  - 2026-09-01
+AU  - Смирнова, С.
+C1  - Federal Scientific Research Institute of Viral Infections «Virome», 23 Letnyaya St., Ekaterinburg, 620030, Russian Federation; Ural State Medical University, 3 Repina St., Ekaterinburg, 620028, Russian Federation
+AU  - Stagilskaya, Yulia
+C1  - Federal Scientific Research Institute of Viral Infections «Virome», 23 Letnyaya St., Ekaterinburg, 620030, Russian Federation;Ural State Medical University, 3 Repina St., Ekaterinburg, 620028, Russian Federation
+AU  - Kameneva, A.A.
+C1  - Federal Scientific Research Institute of Viral Infections «Virome», 23 Letnyaya St., Ekaterinburg, 620030, Russian Federation; Ural State Medical University, 3 Repina St., Ekaterinburg, 620028, Russian Federation
+AU  - Avdyunin, Dmitry
+C1  - Federal Scientific Research Institute of Viral Infections «Virome», 23 Letnyaya St., Ekaterinburg, 620030, Russian Federation
+AU  - Zhuikov, Nikolai
+C1  - Federal Scientific Research Institute of Viral Infections «Virome», 23 Letnyaya St., Ekaterinburg, 620030, Russian Federation
+LA  - en
+KW  - postpartum women
+KW  - opportunistic pathogens
+KW  - antimicrobial resistance
+KW  - neonatal outcomes
+KW  - risk factors
+KW  - maternal colonization
+KW  - neonatal intensive care
+KW  - preterm birth
+KW  - postpartum hospitalization
+KW  - social determinants of health
+IS  - 3
+SP  - 160
+EP  - 171
+AB  - Colonization of the birth canal of postpartum women with resistant opportunistic microorganisms (OPs) is a key link in the development of infectious complications in the postpartum period and poses a threat to newborns. Classical methods of epidemiological analysis do not always allow taking into account complex interactions of risk factors. The aim of the study is to predict the risk of colonization of the birth canal of postpartum women with resistant strains of OPs and to assess the impact on outcomes in their newborns using machine learning. We performed a retrospective analysis of 166 birth histories and exchange cards of pregnant women. Two analytical samples were formed: «Puerperants» (105 predictors) and «Newborns» (28 predictors). Classical statistics methods (Fisher’s exact test, relative risk) and five machine learning algorithms were used. The models were evaluated using Accuracy, Precision, Recall, F1-score, and ROC-AUC metrics; interpretation was performed using SHAP analysis. The colonization rate was 60.2 % (100/166). Statistically significant risk factors were rural residence (RR = 1.68), low level of education (RR = 1.80), unemployment (RR = 1.74), unregistered marriage (RR = 1.76), history of abortions (RR = 1.30), preterm birth (RR = 1.50), prolonged prenatal (RR = 1.65) and postpartum (RR = 3.43) hospitalization. The best predictive performance for the «Postpartum women» sample was shown by the Random Forest model (F1-score = 0.846; ROC-AUC = 0.842). Prematurity, diseases of the early neonatal period, and transfer to the intensive care unit were significantly more common in children born to mothers carrying resistant strains. Colonization of the birth canal of postpartum women with resistant strains of OPs is associated with a complex of social, clinical and organizational factors. Machine learning methods allow constructing an effective predictive model and confirm the significant negative impact of maternal colonization on health of newborns.
+ER  -
+TY  - JOUR
+TI  - Wireless monitoring and real-time adaptive predictive indicator of deterioration
+PY  - 2020
+PB  - Nature Portfolio
+SN  - 2045-2322
+T2  - Scientific Reports
+DO  - 10.1038/s41598-020-67835-4
+UR  - https://doi.org/10.1038/s41598-020-67835-4
+DA  - 2020-07-09
+AU  - Duncan, Heather
+C1  - Birmingham Children's Hospital, Steelhouse Lane, B4 6NH, UK. Heather.duncan5@nhs.net
+C1  - Birmingham Children's Hospital, Steelhouse Lane, B4 6NH, UK
+AU  - Fule, Balazs
+C1  - Birmingham Children's Hospital, Steelhouse Lane, B4 6NH, UK
+AU  - Rice, Iain
+C1  - Aston University, Birmingham, UK
+AU  - Sitch, Alice
+C1  - Institute of Applied Health Research, University of Birmingham, Birmingham, UK
+AU  - Lowe, David
+C1  - Aston University, Birmingham, UK
+LA  - en
+KW  - Pediatric Early Warning Score
+KW  - clinical deterioration detection
+KW  - wireless physiological monitoring
+KW  - pulse oximetry
+KW  - hospitalized children
+KW  - bedside monitoring
+VL  - 10
+IS  - 1
+SP  - 11366
+EP  - 11366
+AB  - To assist in the early warning of deterioration in hospitalised children we studied the feasibility of collecting continuous wireless physiological data using Lifetouch (ECG-derived heart and respiratory rate) and WristOx2 (pulse-oximetry and derived pulse rate) sensors. We compared our bedside paediatric early warning (PEW) score and a machine learning automated approach: a Real-time Adaptive Predictive Indicator of Deterioration (RAPID) to identify children experiencing significant clinical deterioration. 982 patients contributed 7,073,486 min during 1,263 monitoring sessions. The proportion of intended monitoring time was 93% for Lifetouch and 55% for WristOx2. Valid clinical data was 63% of intended monitoring time for Lifetouch and 50% WristOx2. 29 patients experienced 36 clinically significant deteriorations. The RAPID Index detected significant deterioration more frequently (77% to 97%) and earlier than the PEW score ≥ 9/26. High sensitivity and negative predictive value for the RAPID Index was associated with low specificity and low positive predictive value. We conclude that it is feasible to collect clinically valid physiological data wirelessly for 50% of intended monitoring time. The RAPID Index identified more deterioration, before the PEW score, but has a low specificity. By using the RAPID Index with a PEW system some life-threatening events may be averted.
+ER  -
+TY  - JOUR
+TI  - A Large Language Model Approach to Functional Status Scale Assessment
+PY  - 2026
+PB  - Lippincott Williams & Wilkins
+SN  - 1529-7535
+T2  - Pediatric Critical Care Medicine
+DO  - 10.1097/pcc.0000000000003916
+UR  - https://doi.org/10.1097/pcc.0000000000003916
+DA  - 2026-02-11
+AU  - Martin, Blake
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Department of Biomedical Informatics, University of Colorado School of Medicine, Aurora, CO
+C1  - Section of Critical Care Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, CO
+AU  - Janas, Anna
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Section of Critical Care Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, CO
+AU  - Miller, Kristen
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Section of Critical Care Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, CO
+AU  - Davies, Sara
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Research Informatics and Data Science, Children’s Hospital Colorado, Aurora, CO
+AU  - Bennett, Tellen
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Department of Biomedical Informatics, University of Colorado School of Medicine, Aurora, CO
+C1  - Section of Critical Care Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, CO
+AU  - Maddux, Aline
+C1  - Children’s Hospital Colorado, Aurora, CO
+C1  - Section of Critical Care Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, CO
+LA  - en
+KW  - Functional Status Scale
+KW  - GPT-4o
+KW  - large language models
+KW  - critically ill children
+KW  - intensive care unit
+KW  - mechanical ventilation
+KW  - functional status assessment
+KW  - clinical notes
+KW  - post-discharge morbidity
+KW  - interobserver agreement
+KW  - hospital discharge outcomes
+KW  - mortality prediction
+KW  - length of hospital stay
+KW  - hospital readmission
+VL  - 27
+IS  - 5
+SP  - 586
+EP  - 595
+AB  - OBJECTIVES: To develop a fine-tuned version of the generative pretrained transformer (GPT)-4o artificial intelligence (AI) model able to estimate Functional Status Scale (FSS) scores among critically ill children. DESIGN: Secondary analysis of a prospective, observational cohort of critically ill children 1 month to 18 years old who required invasive mechanical ventilation for greater than or equal to 3 days. Four patient notes from each of three hospitalization timepoints-baseline (history & physical), PICU transfer, and hospital discharge-along with retrospectively assigned FSS scores were used to train the model. The resulting custom GPT (hereafter, FSS-AI) was then applied to the remaining 428 notes. The GPT-generated FSS scores were then compared with the manually assigned scores determined prospectively during the original study. SETTING: A single, quaternary-care academic pediatric hospital. PATIENTS: Children who completed the original study, survived to discharge, and had FSS scores documented. INTERVENTIONS: None. MEASUREMENTS AND MAIN RESULTS: FSS-AI analyzed 428 notes from 147 patients over 255 minutes (averaging 35.7 s/note). FSS-AI demonstrated moderate agreement with manually determined total FSS scores at the pre-illness baseline (weighted Cohen's Kappa, 0.59; 95% CI, 0.49-0.70) and hospital discharge (0.51; 95% CI, 0.43-0.58) timepoints, with slightly lower agreement at PICU transfer (0.45; 95% CI, 0.37-0.54). For discrimination of normal total FSS scores (6-7) from abnormal scores (≥ 8), FSS-AI accuracy and positive predictive value were highest at the pre-illness baseline (0.90 and 0.95, respectively) and hospital discharge (0.81-0.75) timepoints. FSS-AI identified children with a new morbidity at hospital discharge (total FSS increase ≥ 3 or domain FSS increase ≥ 2) with accuracy and sensitivity of 0.75 and 0.56. CONCLUSIONS: A custom version of GPT-4o was able to estimate FSS scores at multiple hospitalization timepoints. The tool demonstrated moderate agreement with manually determined scores, could discriminate children with normal vs. abnormal FSS (best performance at baseline and hospital discharge timepoints), and had fair accuracy for detecting new morbidities present at hospital discharge.
+ER  -
+TY  - JOUR
+TI  - Defragmenting Care
+PY  - 2010
+PB  - American College of Physicians
+SN  - 0003-4819
+T2  - Annals of Internal Medicine
+DO  - 10.7326/0003-4819-153-11-201012070-00010
+UR  - https://doi.org/10.7326/0003-4819-153-11-201012070-00010
+DA  - 2010-12-07
+AU  - Jencks, Stephen
+C1  - From Baltimore, MD 21210
+LA  - en
+KW  - care transitions
+KW  - hospital readmission
+KW  - care fragmentation
+KW  - emergency department visits
+KW  - hospital discharge
+KW  - care coordination
+KW  - health care waste
+KW  - hospital costs
+KW  - older adults
+KW  - heart failure
+KW  - post-discharge care
+KW  - hospital readmission prevention
+KW  - health care delivery reform
+KW  - quality of care
+VL  - 153
+IS  - 11
+SP  - 757
+EP  - 758
+ER  -
+TY  - JOUR
+TI  - Error in Medicine: What Have We Learned?
+PY  - 2000
+PB  - American College of Physicians
+SN  - 0003-4819
+T2  - Annals of Internal Medicine
+DO  - 10.7326/0003-4819-132-9-200005020-00025
+UR  - https://doi.org/10.7326/0003-4819-132-9-200005020-00025
+DA  - 2000-05-02
+AU  - Bates, David
+C1  - Brigham and Women's Hospital; Boston, MA 02115 (Bates)
+C1  - Brigham and Women's Hospital; Boston, MA 02115 (Gawande)
+C1  - Brigham and Women's Hospital
+AU  - Gawande, Atul
+C1  - Brigham and Women's Hospital; Boston, MA 02115 (Bates)
+C1  - Brigham and Women's Hospital; Boston, MA 02115 (Gawande)
+C1  - Brigham and Women's Hospital
+LA  - en
+KW  - medical errors
+KW  - patient safety
+KW  - human error
+KW  - medical negligence
+KW  - To Err Is Human
+KW  - Institute of Medicine report
+KW  - medical malpractice
+KW  - health care costs
+KW  - informed consent
+VL  - 132
+IS  - 9
+SP  - 763
+EP  - 767
+ER  -

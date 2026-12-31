@@ -1,0 +1,87 @@
+PubMed:
+=======
+( "Child"[MeSH Terms] OR "Infant"[MeSH Terms] OR "Adolescent"[MeSH Terms] OR "Pediatrics"[MeSH Terms] OR child*[Title/Abstract] OR pediatric*[Title/Abstract] OR paediatric*[Title/Abstract] OR infant*[Title/Abstract] OR adolescen*[Title/Abstract] ) AND ( ( ("Intensive Care Units, Pediatric"[MeSH Terms] OR "intensive care"[Title/Abstract] OR "critical care"[Title/Abstract] OR ICU[Title/Abstract] OR PICU[Title/Abstract]) AND (transfer*[Title/Abstract] OR "unplanned admission*"[Title/Abstract] OR "unexpected admission*"[Title/Abstract] OR "unscheduled admission*"[Title/Abstract] OR "emergency admission*"[Title/Abstract] OR "escalation of care"[Title/Abstract]) ) OR ( ("clinical deterioration"[Title/Abstract] OR "critical deterioration"[Title/Abstract] OR "patient deterioration"[Title/Abstract] OR "physiological deterioration"[Title/Abstract] OR "acute deterioration"[Title/Abstract] OR "critical event*"[Title/Abstract] OR "escalation of care"[Title/Abstract] OR "early warning"[Title/Abstract] OR "rapid response"[Title/Abstract] OR PEWS[Title/Abstract]) AND (ward*[Title/Abstract] OR inpatient*[Title/Abstract] OR hospitalized[Title/Abstract] OR hospitalised[Title/Abstract] OR "Inpatients"[MeSH Terms]) ) OR pCART[Title/Abstract] ) AND ( "Machine Learning"[MeSH Terms] OR "Deep Learning"[MeSH Terms] OR "Neural Networks, Computer"[MeSH Terms] OR "machine learning"[Title/Abstract] OR "artificial intelligence"[Title/Abstract] OR "deep learning"[Title/Abstract] OR "neural network*"[Title/Abstract] OR "random forest*"[Title/Abstract] OR "support vector machine*"[Title/Abstract] OR "gradient boost*"[Title/Abstract] OR "decision tree*"[Title/Abstract] OR "ensemble learning"[Title/Abstract] OR "supervised learning"[Title/Abstract] OR "predictive analytics"[Title/Abstract] OR "predictive model*"[Title/Abstract] OR "data-driven prediction"[Title/Abstract] OR "data mining"[Title/Abstract] OR XGBoost[Title/Abstract] OR LightGBM[Title/Abstract] OR CatBoost[Title/Abstract] OR LSTM[Title/Abstract] OR "recurrent neural network*"[Title/Abstract] )
+
+
+
+OpenAlex:
+=========
+(
+"pediatric" OR "paediatric" OR "children"
+OR "child" OR "infant" OR "adolescent"
+)
+AND
+(
+"ICU transfer" OR "ICU transfers"
+OR "PICU transfer" OR "PICU transfers"
+OR "transfer to the ICU"
+OR "transfer to the PICU"
+OR "transfer to ICU"
+OR "transfer to PICU"
+OR "transfer to intensive care"
+OR "transfer to the intensive care unit"
+OR "unplanned ICU admission"
+OR "unplanned PICU admission"
+OR "ward to ICU"
+OR "ward to PICU"
+OR "pCART"
+OR
+(
+("clinical deterioration" OR "critical deterioration"
+OR "critical events" OR "escalation of care")
+AND
+("ward" OR "wards" OR "inpatient"
+OR "hospitalized" OR "hospitalised")
+)
+)
+AND
+(
+"machine learning"
+OR "deep learning"
+OR "artificial intelligence"
+OR "random forest"
+OR "neural network"
+OR "neural networks"
+OR "gradient boosting"
+OR "gradient boosted"
+OR "support vector machine"
+OR "ensemble learning"
+OR "XGBoost" OR "LightGBM" OR "LSTM"
+)
+AND
+(
+predict* OR "early warning"
+OR "risk stratification"
+OR "risk assessment"
+OR "early detection"
+)
+
+
+
+
+Cochrane Library:
+=================
+(
+[mh "Child"] OR [mh "Infant"] OR [mh "Adolescent"] OR [mh "Pediatrics"]
+OR (child* OR pediatric* OR paediatric* OR infant* OR adolescen* OR youth* OR teenager*):ti,ab,kw
+)
+AND
+(
+(([mh "Intensive Care Units, Pediatric"] OR ("intensive care" OR "critical care" OR ICU OR PICU):ti,ab,kw)
+AND (transfer* OR "unplanned admission" OR "unexpected admission" OR "unscheduled admission" OR "emergency admission" OR "escalation of care"):ti,ab,kw)
+OR
+(([mh "Clinical Deterioration"] OR ("clinical deterioration" OR "critical deterioration" OR "patient deterioration" OR "physiological deterioration" OR "acute deterioration" OR "critical events" OR "escalation of care" OR "early warning" OR "rapid response" OR PEWS):ti,ab,kw)
+AND ([mh "Inpatients"] OR (ward* OR inpatient* OR hospitalized OR hospitalised):ti,ab,kw))
+OR (pCART OR "ward to ICU" OR "ward to PICU" OR ICU OR PICU OR "intensive care" OR "critical care" OR "intensive care unit" OR "pediatric intensive care" OR "paediatric intensive care" OR deteriorat* OR "early warning" OR "critical illness" OR "critical event" OR "rapid response" OR "clinical instability" OR "escalation of care" OR PEWS OR "hospital transfer" OR "patient transfer" OR "emergency transfer" OR "unplanned admission" OR "unexpected admission" OR "ICU admission" OR "PICU admission" OR "intensive care admission"):ti,ab,kw
+)
+AND
+(
+[mh "Machine Learning"] OR [mh "Deep Learning"] OR [mh "Neural Networks, Computer"]
+OR ("machine learning" OR "artificial intelligence" OR "deep learning" OR (random NEXT forest*) OR (neural NEXT network*) OR (gradient NEXT boost*) OR (decision NEXT tree*) OR "support vector machine" OR "ensemble learning" OR "supervised learning" OR "predictive analytics" OR (predictive NEXT model*) OR "data-driven prediction" OR "data mining" OR XGBoost OR LightGBM OR CatBoost OR LSTM OR "recurrent neural network" OR "risk prediction" OR "predictive model" OR "prediction model" OR "predictive modelling" OR "predictive modeling" OR "risk stratification" OR "data driven" OR "computer assisted" OR "clinical decision support" OR (predict* NEAR/3 algorithm*) OR (predict* NEAR/3 model*) OR (risk NEAR/3 algorithm*) OR (automated NEAR/3 prediction)):ti,ab,kw
+)
+
+
+
+
+
+
